@@ -23,26 +23,29 @@ function tag(item, name) {
 function stableId(source, title, url) {
   return `${source}-${Buffer.from(`${title}|${url}`).toString('base64url').slice(0, 28)}`;
 }
+function normalize(value = '') {
+  return value.toLocaleLowerCase('fr').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
 function getLocation(text, source) {
-  const normalized = text.toLocaleLowerCase('fr');
+  const normalized = normalize(text);
   for (const [city, coordinates] of Object.entries(source.locations || {})) {
-    if (normalized.includes(city.toLocaleLowerCase('fr'))) return { city, latitude: coordinates[0], longitude: coordinates[1] };
+    if (normalized.includes(normalize(city))) return { city, latitude: coordinates[0], longitude: coordinates[1] };
   }
   if (source.mapFallback === false) return { city: source.defaultCity || null };
   return { city: 'Narbonne', latitude: config.lieu.latitude, longitude: config.lieu.longitude };
 }
 function relevance(text, source) {
-  const normalized = text.toLocaleLowerCase('fr').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');
-  const matches = (terms) => (terms || []).filter((word) => normalized.includes(word.toLocaleLowerCase('fr').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '')));
+  const normalized = normalize(text);
+  const matches = (terms) => (terms || []).filter((word) => normalized.includes(normalize(word)));
   const focusMatches = matches(source.focusKeywords);
   const topicMatches = matches(source.keywords || config.motsCles);
   const zones = matches(config.zones || []);
-  const companyMention = matches([config.entreprise, 'tetes plates', 'têtes plates']).length > 0;
+  const companyMention = matches([config.entreprise, 'tetes plates']).length > 0;
   const score = Math.min(100, 12 + focusMatches.length * 17 + topicMatches.length * 5 + zones.length * 7 + (companyMention ? 30 : 0));
   return { score, focusMatches, topicMatches };
 }
 function parseRss(xml, source) {
-  return [...xml.matchAll(/<(?:item|entry)\\b[^>]*>([\\s\\S]*?)<\\/(?:item|entry)>/gi)].map(([, item]) => {
+  return [...xml.matchAll(/<(?:item|entry)\b[^>]*>([\s\S]*?)<\/(?:item|entry)>/gi)].map(([, item]) => {
     const title = tag(item, 'title');
     const description = tag(item, 'description') || tag(item, 'summary') || tag(item, 'content:encoded');
     const rawLink = tag(item, 'link') || item.match(/<link[^>]+href=["']([^"']+)["']/i)?.[1] || '';
@@ -94,10 +97,10 @@ try {
 
 const unique = new Map();
 for (const item of [...collected, ...previous.events.filter((event) => !sourceConfigs.some((source) => source.id === event.sourceId))]) {
-  const key = `${item.title.toLocaleLowerCase('fr').replace(/[^\\p{L}\\p{N}]+/gu, ' ').trim()}|${item.city || ''}`;
+  const key = `${normalize(item.title).replace(/[^\p{L}\p{N}]+/gu, ' ').trim()}|${item.city || ''}`;
   if (!unique.has(key) || (item.score || 0) > (unique.get(key).score || 0)) unique.set(key, item);
 }
 const events = [...unique.values()].filter((item) => new Date(item.date) >= cutoff).sort((a, b) => new Date(b.date) - new Date(a.date));
 const result = { updatedAt: now.toISOString(), location: config.lieu, sources: sourceStatuses, events, weather };
-await writeFile(outputPath, `${JSON.stringify(result, null, 2)}\\n`);
+await writeFile(outputPath, `${JSON.stringify(result, null, 2)}\n`);
 console.log(`Écrit ${events.length} éléments pertinents dans data/veille.json`);
