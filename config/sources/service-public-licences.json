@@ -1,0 +1,13 @@
+{
+  "id": "service-public-licences",
+  "name": "Service-Public.fr · licences et buvettes",
+  "type": "rss",
+  "kind": "news",
+  "enabled": true,
+  "url": "https://news.google.com/rss/search?q=site%3Aservice-public.gouv.fr+%28licence+d%C3%A9bit+boissons+OR+buvette+temporaire+OR+vente+alcool+OR+licence+restaurant%29&hl=fr&gl=FR&ceid=FR%3Afr",
+  "category": "Réglementation",
+  "defaultCity": "France",
+  "mapFallback": false,
+  "keywords": ["licence", "débit de boissons", "buvette", "alcool", "autorisation", "temporaire", "vente", "déclaration"],
+  "locations": {}
+}

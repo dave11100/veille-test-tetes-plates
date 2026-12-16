@@ -1,0 +1,13 @@
+{
+  "id": "legifrance-alcool",
+  "name": "Légifrance · textes officiels sur les débits de boissons",
+  "type": "rss",
+  "kind": "news",
+  "enabled": true,
+  "url": "https://news.google.com/rss/search?q=site%3Alegifrance.gouv.fr+%28d%C3%A9bit+de+boissons+OR+licence+alcool+OR+licence+IV+OR+vente+alcool+OR+buvette+temporaire%29&hl=fr&gl=FR&ceid=FR%3Afr",
+  "category": "Réglementation",
+  "defaultCity": "France",
+  "mapFallback": false,
+  "keywords": ["débit de boissons", "licence", "alcool", "buvette", "vente", "code", "loi", "décret", "arrêté", "Légifrance"],
+  "locations": {}
+}

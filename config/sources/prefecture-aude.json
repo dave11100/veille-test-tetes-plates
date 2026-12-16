@@ -1,0 +1,13 @@
+{
+  "id": "prefecture-aude",
+  "name": "Préfecture de l’Aude · arrêtés et réglementation",
+  "type": "rss",
+  "kind": "news",
+  "enabled": true,
+  "url": "https://news.google.com/rss/search?q=site%3Aaude.gouv.fr+%28buvette+OR+d%C3%A9bit+de+boissons+OR+alcool+OR+arr%C3%AAt%C3%A9+OR+autorisation%29&hl=fr&gl=FR&ceid=FR%3Afr",
+  "category": "Réglementation",
+  "defaultCity": "Aude",
+  "mapFallback": false,
+  "keywords": ["Aude", "préfecture", "arrêté", "alcool", "buvette", "débit de boissons", "autorisation", "sécurité"],
+  "locations": { "Narbonne": [43.1843, 3.0031], "Gruissan": [43.1074, 3.0872], "Port-la-Nouvelle": [43.019, 3.05], "Leucate": [42.9106, 3.0293], "Sigean": [43.0284, 2.9815], "Fleury": [43.2301, 3.1398], "Lézignan-Corbières": [43.2008, 2.7581] }
+}
