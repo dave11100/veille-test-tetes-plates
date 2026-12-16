@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:52:13.299Z",
+  "updatedAt": "2026-12-16T15:22:47.329Z",
   "location": {
     "ville": "Narbonne",
     "latitude": 43.1843,
@@ -11,32 +11,76 @@
       "id": "actualites-biere",
       "name": "Google Actualités · bière artisanale et marché",
       "ok": true,
-      "checkedAt": "2026-12-16T13:52:13.299Z",
+      "checkedAt": "2026-12-16T15:22:47.329Z",
       "count": 3
     },
     {
       "id": "concurrence-locale",
       "name": "Google Actualités · brasseries et bars du secteur",
       "ok": true,
-      "checkedAt": "2026-12-16T13:52:13.299Z",
+      "checkedAt": "2026-12-16T15:22:47.329Z",
       "count": 1
     },
     {
       "id": "evenements-narbonne",
       "name": "Google Actualités · événements autour de Narbonne",
       "ok": true,
-      "checkedAt": "2026-12-16T13:52:13.299Z",
-      "count": 36
+      "checkedAt": "2026-12-16T15:22:47.329Z",
+      "count": 37
+    },
+    {
+      "id": "legifrance-alcool",
+      "name": "Légifrance · textes officiels sur les débits de boissons",
+      "ok": true,
+      "checkedAt": "2026-12-16T15:22:47.329Z",
+      "count": 2
+    },
+    {
+      "id": "mairie-narbonne-reglementation",
+      "name": "Ville de Narbonne · arrêtés et autorisations",
+      "ok": true,
+      "checkedAt": "2026-12-16T15:22:47.329Z",
+      "count": 1
     },
     {
       "id": "opportunites-aude",
       "name": "Google Actualités · buvettes et exposants dans l’Aude",
       "ok": true,
-      "checkedAt": "2026-12-16T13:52:13.299Z",
-      "count": 17
+      "checkedAt": "2026-12-16T15:22:47.329Z",
+      "count": 16
+    },
+    {
+      "id": "prefecture-aude",
+      "name": "Préfecture de l’Aude · arrêtés et réglementation",
+      "ok": true,
+      "checkedAt": "2026-12-16T15:22:47.329Z",
+      "count": 1
+    },
+    {
+      "id": "service-public-licences",
+      "name": "Service-Public.fr · licences et buvettes",
+      "ok": true,
+      "checkedAt": "2026-12-16T15:22:47.329Z",
+      "count": 5
     }
   ],
   "events": [
+    {
+      "id": "evenements-narbonne-VW4gbm91dmVhdSBzdGFuZCBkZSBm",
+      "title": "Un nouveau stand de fleurs fraîches a éclos au marché des Halles de Narbonne - L'Indépendant",
+      "description": "Un nouveau stand de fleurs fraîches a éclos au marché des Halles de Narbonne &nbsp;&nbsp; L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZGhhS1ZJQ2dPMmNscnBVTUMwT3NBNXpzaV9wU2k1Q3hhazV4OWtyaG93SERVdHp3TGJkdjFOeW1BakRnUFFGc2tOUmVfTE5NY2JuMmUyRXlJbGVfZXhSamtibmZaTXF5MG9RaUdWRDBXT2RTTnBFakpiZnhjWGRwZlIydlB1WFlwWjYwUmMwallmaWVMVVlra0dZN0JSa0RHRUdIWnZjOFhrMEptQmhrOGY0dmJRQmxyZ3lUUlFTS2lTdDZsZWQw?oc=5",
+      "date": "2026-12-16T13:51:00.000Z",
+      "publishedAt": "2026-12-16T13:51:00.000Z",
+      "kind": "event",
+      "category": "Événements locaux",
+      "sourceId": "evenements-narbonne",
+      "sourceName": "Google Actualités · événements autour de Narbonne",
+      "score": 61,
+      "city": "Narbonne",
+      "latitude": 43.1843,
+      "longitude": 3.0031
+    },
     {
       "id": "opportunites-aude-TGF2YXVyLiBBcHBlbCBk4oCZb2Zm",
       "title": "Lavaur. Appel d’offres : 11 plis pour la maintenance des équipements - ladepeche.fr",
@@ -434,6 +478,48 @@
       "longitude": 3.0031
     },
     {
+      "id": "legifrance-alcool-QXJ0aWNsZSBBbm5leGUgLSBBcnLD",
+      "title": "Article Annexe - Arrêté du 16 mai 2008 relatif aux critères et conditions de délivrance des attestations d'aptitude médicale de classe 3 nécessaires pour assurer les services du contrôle de la circulation aérienne et à l'organisation des services de médecine aér - Legifrance",
+      "description": "Article Annexe - Arrêté du 16 mai 2008 relatif aux critères et conditions de délivrance des attestations d'aptitude médicale de classe 3 nécessaires pour assurer les services du contrôle de la circulation aérienne et à l'organisation des services de médecine aér &nbsp;&nbsp; Legifrance",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSzczVGd5VzNjbGxmMWdfTXVLbkx0VWFSSXFSclRZUXJLeHp6eFBHRzd2YlBTQjBNaFR1YjBPWmJkbnlaZkoxcTJVVjBCZnZfQjNwS3RoZkNULXI3dW1oOURaWVJsV0gwYjFhMjdlajg2UXRMN21rRm8wRXdMZXNQcGpsaHI?oc=5",
+      "date": "2026-12-03T23:59:19.000Z",
+      "publishedAt": "2026-12-03T23:59:19.000Z",
+      "kind": "news",
+      "category": "Réglementation",
+      "sourceId": "legifrance-alcool",
+      "sourceName": "Légifrance · textes officiels sur les débits de boissons",
+      "score": 37,
+      "city": "France"
+    },
+    {
+      "id": "service-public-licences-Tk9USUNFIEVYUExJQ0FUSVZFIHBv",
+      "title": "NOTICE EXPLICATIVE pour remplir le formulaire CERFA n° 11542*05 - Service Public",
+      "description": "NOTICE EXPLICATIVE pour remplir le formulaire CERFA n° 11542*05 &nbsp;&nbsp; Service Public",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WSm1Wa2FyTHhsNVR2aVFZLTliNlZrQjlEdE1Fd2ZzSXZLSVRaUjFKSW5oSEpMVmlQb3VDQnZQLW1XQ0g5UXY5OF9UaEg1R0kwZUZPay1ZUlJIcVFXZ2pJQjZMVTRYRGpvUFAtZmh3X0JnTmZXbUoyMDJualk?oc=5",
+      "date": "2026-12-03T19:44:36.000Z",
+      "publishedAt": "2026-12-03T19:44:36.000Z",
+      "kind": "news",
+      "category": "Réglementation",
+      "sourceId": "service-public-licences",
+      "sourceName": "Service-Public.fr · licences et buvettes",
+      "score": 25,
+      "city": "France"
+    },
+    {
+      "id": "service-public-licences-w6AgcmVtcGxpciBwYXIgbGUgZ8Op",
+      "title": "à remplir par le gérant du débit de rattachement - Service Public",
+      "description": "à remplir par le gérant du débit de rattachement &nbsp;&nbsp; Service Public",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Fc0hBTThzS0diS3ppSFg2UWVsaExQQmdyMWd0ZVo2d0paeHp0c09EUnJMUUlQTURsekd6NVBlQUpsekhCcUpJWXQwUkU3cnRWd0ZPcEx3UnBTdEM3YlB4akNtd3F3THlfUFp3?oc=5",
+      "date": "2026-12-03T08:17:17.000Z",
+      "publishedAt": "2026-12-03T08:17:17.000Z",
+      "kind": "news",
+      "category": "Réglementation",
+      "sourceId": "service-public-licences",
+      "sourceName": "Service-Public.fr · licences et buvettes",
+      "score": 25,
+      "city": "France"
+    },
+    {
       "id": "evenements-narbonne-w4AgTmFyYm9ubmUsIExlIENhcnLD",
       "title": "À Narbonne, Le Carré fait rimer fête et solidarité - L'Indépendant",
       "description": "À Narbonne, Le Carré fait rimer fête et solidarité &nbsp;&nbsp; L'Indépendant",
@@ -450,12 +536,12 @@
       "longitude": 3.0031
     },
     {
-      "id": "opportunites-aude-U3BlY3RhY2xlLCB0cmFpbiwgbWFy",
-      "title": "Spectacle, train, marché, concours de bûches... Les fêtes de Noël s'emparent du centre-ville de Bram et voici le programme de toutes les animations - ladepeche.fr",
-      "description": "Spectacle, train, marché, concours de bûches... Les fêtes de Noël s'emparent du centre-ville de Bram et voici le programme de toutes les animations &nbsp;&nbsp; ladepeche.fr",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMjFXSnFNbzJFRVYyUjdsWjdrUHlKWDY0MWstZjBUelNQMUMtT2hFczBCS2JnX3E3YU5heWNwcEJKN3FpdnJaTUJ6QTdtR2xtSFZtT3NadjQ0V1c1YnVsS2dtWmowaC1fSGNQeUhaci0yNVMydnZ0VGZLZXM1SnFoWk9yVm1iMHhUR0Qzd2d0MmFUbkJyUzVvSWx6X3RET3NkZF9HU250Sk8tUFk3MU9xYW5QTGJsbVh6aklKbmpYdExMSkJaQ0ZTTDFkV2JzcHVQclhfMHdLcHNBWjNCV2RMOUh4bUFrb3pzNjdFbENCeHNQWVVLa3dJUW5QUFZtcFMtRF9Rc3dLYmt6NnNoYzgxeVFWeW1oaUpP?oc=5",
-      "date": "2026-12-02T08:00:00.000Z",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "id": "opportunites-aude-NDYgZXhwb3NhbnRzLCBjaGFudHMs",
+      "title": "46 exposants, chants, concert, arrivée du Père Noël en petit train... Un Noël féérique dans cette commune du Morbihan - Actu.fr",
+      "description": "46 exposants, chants, concert, arrivée du Père Noël en petit train... Un Noël féérique dans cette commune du Morbihan &nbsp;&nbsp; Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUF9TbU9mcTVmak83bklES1BSWVFZbGFXQ3NJa0JqQ19samxfNmpkdXgwMXFjS0YwRGIwS1dZLUVwQWFrRC1pN1E4ZmFhcjRlNGhyZTFfRDB2dDBpMG5LaElQcE9PaGctMjJPcVhKSWFzNWFiX0M1eFAwaDBmTHdFWmxLNWRHb293M3o2aWRHYkRCdnlSRFMxbGNIdVlCU2dlZ2JPWTlLNWw1N2Rob3JTcXllQ2MxbndnNVRBXzRaOGM1NHdWLW1sc2JnMk83OXB3V052aW9EaG9fWmdSRlAxNkpYRk9iWU13eUN4a2RDeUFsMkFqandF?oc=5",
+      "date": "2026-12-03T08:00:00.000Z",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
       "kind": "event",
       "category": "Opportunités commerciales",
       "sourceId": "opportunites-aude",
@@ -466,10 +552,10 @@
       "longitude": 3.0031
     },
     {
-      "id": "opportunites-aude-QVBQRUwgw4AgVMOJTU9JR05BR0VT",
-      "title": "APPEL À TÉMOIGNAGES Noël 2026 : vêtement, jouet et console d’occasion… Vous avez décidé d’offrir des cadeaux de seconde main à vos proches ? Racontez-nous - Midi Libre",
-      "description": "APPEL À TÉMOIGNAGES Noël 2026 : vêtement, jouet et console d’occasion… Vous avez décidé d’offrir des cadeaux de seconde main à vos proches ? Racontez-nous &nbsp;&nbsp; Midi Libre",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWHRGMjFBem41akdMcnJqZDh4bWZTbGNJSVhfdmZhVldHaEQzWDNvS0ZJMVZIUEM2Uzl5UmMzTVRLbVlqZjN6ajBkLU01dFVJUVNFcEY2MkROUkt5T2xGS1UtckVXRl9hcWV6T3R4WEIwaTlzY0FtcXo0SXpCUllqMjMzeHVDX0M2V202dk9iaFh1TTJrUy1zcGZKbmEtV3ZXOG9Nb0RINEFqV0hvOEdkLWtPejliVHJmV3NMRFBEdHlhaWdZUVJ1YThhYzl4MExzZ1J1a1Z2emZXa2pMdm5qT3NPUVFiNDN0bWxwWnBKSmk?oc=5",
+      "id": "opportunites-aude-U3BlY3RhY2xlLCB0cmFpbiwgbWFy",
+      "title": "Spectacle, train, marché, concours de bûches... Les fêtes de Noël s'emparent du centre-ville de Bram et voici le programme de toutes les animations - ladepeche.fr",
+      "description": "Spectacle, train, marché, concours de bûches... Les fêtes de Noël s'emparent du centre-ville de Bram et voici le programme de toutes les animations &nbsp;&nbsp; ladepeche.fr",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMjFXSnFNbzJFRVYyUjdsWjdrUHlKWDY0MWstZjBUelNQMUMtT2hFczBCS2JnX3E3YU5heWNwcEJKN3FpdnJaTUJ6QTdtR2xtSFZtT3NadjQ0V1c1YnVsS2dtWmowaC1fSGNQeUhaci0yNVMydnZ0VGZLZXM1SnFoWk9yVm1iMHhUR0Qzd2d0MmFUbkJyUzVvSWx6X3RET3NkZF9HU250Sk8tUFk3MU9xYW5QTGJsbVh6aklKbmpYdExMSkJaQ0ZTTDFkV2JzcHVQclhfMHdLcHNBWjNCV2RMOUh4bUFrb3pzNjdFbENCeHNQWVVLa3dJUW5QUFZtcFMtRF9Rc3dLYmt6NnNoYzgxeVFWeW1oaUpP?oc=5",
       "date": "2026-12-02T08:00:00.000Z",
       "publishedAt": "2026-12-02T08:00:00.000Z",
       "kind": "event",
@@ -608,6 +694,20 @@
       "longitude": 3.0031
     },
     {
+      "id": "service-public-licences-RE9TU0lFUiBERSBERU1BTkRFIETi",
+      "title": "DOSSIER DE DEMANDE D’AGRÉMENT - Service Public",
+      "description": "DOSSIER DE DEMANDE D’AGRÉMENT &nbsp;&nbsp; Service Public",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51dEJ3SlNsc00wSXRIZzFyTWZjQmR2M05XZllDUXlrd2JDTVN5QjhRVXZMSnlKeDh1M2JDSWJFcmNCTERZdl9wTFFDYXZTV1VoS1l2YzJXb1J0ZTdLc1FSOEhSVG5OZnBKWFZj?oc=5",
+      "date": "2026-11-28T00:30:20.000Z",
+      "publishedAt": "2026-11-28T00:30:20.000Z",
+      "kind": "news",
+      "category": "Réglementation",
+      "sourceId": "service-public-licences",
+      "sourceName": "Service-Public.fr · licences et buvettes",
+      "score": 25,
+      "city": "France"
+    },
+    {
       "id": "evenements-narbonne-TmFyYm9ubmUgOiBsZSBOb8OrbCBk",
       "title": "Narbonne : le Noël du Port met le cap sur New York - RTS FM",
       "description": "Narbonne : le Noël du Port met le cap sur New York &nbsp;&nbsp; RTS FM",
@@ -622,6 +722,20 @@
       "city": "Narbonne",
       "latitude": 43.1843,
       "longitude": 3.0031
+    },
+    {
+      "id": "service-public-licences-TsKwMTE1NDMqMDUgLSBTZXJ2aWNl",
+      "title": "N°11543*05 - Service Public",
+      "description": "N°11543*05 &nbsp;&nbsp; Service Public",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53UjhPNlZsemt5RGhIUFNGdmhqLVZrNXZUM2k1SFJjZ1lfdVptYXJ0ZUFTSkpDLVBVTWlLU0t4WGdydzV6elpkeFJ2bkRQcVpESzNrQXZwb3RfTGlNbTZkMDZRNUw1dWczTVRR?oc=5",
+      "date": "2026-11-27T08:28:18.000Z",
+      "publishedAt": "2026-11-27T08:28:18.000Z",
+      "kind": "news",
+      "category": "Réglementation",
+      "sourceId": "service-public-licences",
+      "sourceName": "Service-Public.fr · licences et buvettes",
+      "score": 25,
+      "city": "France"
     },
     {
       "id": "actualites-biere-wqsgRmFpcmUgZMOpY291dnJpciBj",
@@ -670,6 +784,20 @@
       "longitude": 3.0031
     },
     {
+      "id": "legifrance-alcool-QXJyw6p0w6kgZHUgMjAgbm92ZW1i",
+      "title": "Arrêté du 20 novembre 2026 portant création de l'option Agritourisme du certificat de spécialisation agricole et fixant ses conditions de délivrance - Legifrance",
+      "description": "Arrêté du 20 novembre 2026 portant création de l'option Agritourisme du certificat de spécialisation agricole et fixant ses conditions de délivrance &nbsp;&nbsp; Legifrance",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uRzdHcjU5Qmd0LXBYWVRKcm9xek9XV1JDeFlfTWw2RlBYNC1KNENjWWxBc2JOVURNUmFmR1pGWjRkVnpreC1UdWR2V2I5QVdTbVpqTDFKWTItUVZrUXpzR2lOeEcycGVTeWpN?oc=5",
+      "date": "2026-11-27T08:00:00.000Z",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "kind": "news",
+      "category": "Réglementation",
+      "sourceId": "legifrance-alcool",
+      "sourceName": "Légifrance · textes officiels sur les débits de boissons",
+      "score": 37,
+      "city": "France"
+    },
+    {
       "id": "evenements-narbonne-UHJvZ3JhbW1lIGRlcyBGw6nDqXJp",
       "title": "Programme des Fééries de Noël à Narbonne 2026 : marché, patinoire, spectacles et animations - jds.fr",
       "description": "Programme des Fééries de Noël à Narbonne 2026 : marché, patinoire, spectacles et animations &nbsp;&nbsp; jds.fr",
@@ -702,36 +830,18 @@
       "longitude": 3.0031
     },
     {
-      "id": "opportunites-aude-TGUgbWFyY2jDqSBkZSBOb8OrbCBh",
-      "title": "Le marché de Noël a tenu toutes ses promesses - Midi Libre",
-      "description": "Le marché de Noël a tenu toutes ses promesses &nbsp;&nbsp; Midi Libre",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLW92QndkaHhOYWZudDlWWmw4UVB0TWRwSTNWUHBvaGJzdVdBUC1jUE5qM3JyaDVBU0JudmJvQjJMS3lZSERCd0lObms0NTdkY3dRRzh4b2RzMEVpVkNxU1F1Ym42RUhlRWdCYjFFQUpjSGlNWUVQVWt4RFgwUDlaeUQxSm4wYzdudFF6amZ2OVhOX1dzWXpwWWZ3?oc=5",
-      "date": "2026-11-25T08:00:00.000Z",
-      "publishedAt": "2026-11-25T08:00:00.000Z",
-      "kind": "event",
-      "category": "Opportunités commerciales",
-      "sourceId": "opportunites-aude",
-      "sourceName": "Google Actualités · buvettes et exposants dans l’Aude",
-      "score": 37,
-      "city": "Narbonne",
-      "latitude": 43.1843,
-      "longitude": 3.0031
-    },
-    {
-      "id": "opportunites-aude-TGVzIG9yZ2FuaXNhdGV1cnMgZGUg",
-      "title": "Les organisateurs de ce marché de Noël aveyronnais promettent \"une expérience magique\", ils ont convié 50 exposants et habillé le tout de nombreuses animations - ladepeche.fr",
-      "description": "Les organisateurs de ce marché de Noël aveyronnais promettent \"une expérience magique\", ils ont convié 50 exposants et habillé le tout de nombreuses animations &nbsp;&nbsp; ladepeche.fr",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZEZWVmhKbkMyQjl1OU1WbHBaNUtYdlptMF8tZnVBTWY2SFhsUEttUUJweTVGSlZiQko2UWNfUjllZE50NFM1a0NkOU14aHItWjRGaThrMV8xQndrMjdUWnZvQ19LeVdZRFVmUEd4ME1wU2NvQXpQanJmR1piQmgtczNYSjRoN0pJbGxaWEV6VFRUS3FWc0pzTFZkX05Lcy1ET0dKOXFhQllZSlliNkNqVzBlVThmZHBCODcwOVNBLTh1QzR5a0lSQVQxcXQwRXRmalJvcURSZ2R5MTVwSVJVU1pWSFFpRXhxeG9namd0Q3V6VWpXR0F6OGkwX2Rjdkt3NXJiRHg5STJJVlA3bzBkNWlrYy1ZZ01sdXQ5VFFTOA?oc=5",
-      "date": "2026-11-24T08:00:00.000Z",
-      "publishedAt": "2026-11-24T08:00:00.000Z",
-      "kind": "event",
-      "category": "Opportunités commerciales",
-      "sourceId": "opportunites-aude",
-      "sourceName": "Google Actualités · buvettes et exposants dans l’Aude",
-      "score": 49,
-      "city": "Narbonne",
-      "latitude": 43.1843,
-      "longitude": 3.0031
+      "id": "service-public-licences-TsKwMTE1NDIqMDUgLSBTZXJ2aWNl",
+      "title": "N°11542*05 - Service Public",
+      "description": "N°11542*05 &nbsp;&nbsp; Service Public",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QTXNlYnU2RThtOThwS1lnYTVET2VBWkZYOWlaWkZtemhGM0FYcko2Si0tTmI2eUI4bnhxcktqbFpValJwc2oySkFzUHQ3cmU3ZVMtcVBxRlZCSkdQOWVsYk9PQTJmMnV2dHdz?oc=5",
+      "date": "2026-11-23T09:32:40.000Z",
+      "publishedAt": "2026-11-23T09:32:40.000Z",
+      "kind": "news",
+      "category": "Réglementation",
+      "sourceId": "service-public-licences",
+      "sourceName": "Service-Public.fr · licences et buvettes",
+      "score": 25,
+      "city": "France"
     },
     {
       "id": "evenements-narbonne-TWVkaXRlcnJhSmF6eiA6IGRlcyBk",
@@ -777,6 +887,22 @@
       "sourceId": "opportunites-aude",
       "sourceName": "Google Actualités · buvettes et exposants dans l’Aude",
       "score": 73,
+      "city": "Narbonne",
+      "latitude": 43.1843,
+      "longitude": 3.0031
+    },
+    {
+      "id": "mairie-narbonne-reglementation-Sm91cm5hbCBvZmZpY2llbCBkZSBs",
+      "title": "Journal officiel de la République française - N° 272 du 21 novembre 2026 - Ville de Narbonne",
+      "description": "Journal officiel de la République française - N° 272 du 21 novembre 2026 &nbsp;&nbsp; Ville de Narbonne",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaUlvNDZvcTNCRFdxMUFrNzVjQ0hSMWEzTTQwQzFoeC10QURTS1FyQjNYV25ra3BKd3k4Xy1TM2dPSXdiU2lCeHprSmlwRU85dUVPbVNNZUZOMC1INVBFelZ5VTY1SlNXMUh1VTZCdEMzMmJnNjJra0ZmbjEtUVRRb1U2QmlmRFNvM2lRRjZFQVlfS3JOWk9vUWItTlBEdw?oc=5",
+      "date": "2026-11-21T08:00:00.000Z",
+      "publishedAt": "2026-11-21T08:00:00.000Z",
+      "kind": "news",
+      "category": "Réglementation",
+      "sourceId": "mairie-narbonne-reglementation",
+      "sourceName": "Ville de Narbonne · arrêtés et autorisations",
+      "score": 49,
       "city": "Narbonne",
       "latitude": 43.1843,
       "longitude": 3.0031
@@ -878,6 +1004,22 @@
       "longitude": 3.0031
     },
     {
+      "id": "opportunites-aude-Q2V0dGUgcGxhY2UgZHUgY2VudHJl",
+      "title": "Cette place du centre-ville de Narbonne va accueillir prochainement un nouveau marché alimentaire - L'Indépendant",
+      "description": "Cette place du centre-ville de Narbonne va accueillir prochainement un nouveau marché alimentaire &nbsp;&nbsp; L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1lINk40SFdreVJtV3Q4VmNmU2twd1ZadHA2b1FVVXdITG14aUhFUjlpeTltbWJ3UkJ4eW1COVlRQVV3TWlGd29PeWdhY3pxcTBHcTVBZVlfUC1ZS1lTSmtsWnhYVDlzN3pTVHBrM3hRVkdIQ2pXTEc5M3hUQlJJT3ZNWlVGRUEyWU5NSWtEWlJ6bW53ZmZ3YTV5elNWZ2psQkphNTJrd25wODI5alRCNXBabksxdzJrb1lhMFhCTDRDdlNxdXhXYjVDOVNrTjBvUUR6bEVhOEM2YVluVlg4dDFJdw?oc=5",
+      "date": "2026-11-18T08:00:00.000Z",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "kind": "event",
+      "category": "Opportunités commerciales",
+      "sourceId": "opportunites-aude",
+      "sourceName": "Google Actualités · buvettes et exposants dans l’Aude",
+      "score": 37,
+      "city": "Narbonne",
+      "latitude": 43.1843,
+      "longitude": 3.0031
+    },
+    {
       "id": "opportunites-aude-VG91dGVzIGxlcyBjb21ww6l0ZW5j",
       "title": "Toutes les compétences et toutes les idées sont les bienvenues dans ce village audois, qui veut faire revivre la tradition des chars fleuris - ladepeche.fr",
       "description": "Toutes les compétences et toutes les idées sont les bienvenues dans ce village audois, qui veut faire revivre la tradition des chars fleuris &nbsp;&nbsp; ladepeche.fr",
@@ -894,26 +1036,24 @@
       "longitude": 3.0031
     },
     {
+      "id": "prefecture-aude-RGVtYW5kZSBk4oCZYXV0b3Jpc2F0",
+      "title": "Demande d’autorisation environnementale - Seuils de Formica et Sédagri - Quillan - Les services de l’État dans l'Aude",
+      "description": "Demande d’autorisation environnementale - Seuils de Formica et Sédagri - Quillan &nbsp;&nbsp; Les services de l’État dans l'Aude",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeGVlYzhuOHc5bnZHMFJJNlJRVTJza29vcmtkQ19Fc05aM3c3UHlFcDRVWGRXZ0R6ZmlOLUQtWU84MXFIc0ctWkk1YWhhbzA4SXE0aGlWVlBySHUyVThSeGpLWXhBOTJuNUtoVnh4czNzMm9UUXF2SndlRzZfYlBxaHV5Sjk0QzZ1OTRqVTIwZE5GME1LSkZjYUlQLW1vVWkyc3dveDdGN05xUnVWQ0RxTlZOdGowTHYyeXpiMmgyNjBTVWVsVnhJd0M0dXpHRm53b3pwNGtsaUFhUU5HQTM3S1ZhR3RMTjI3dVhtN2d2TWlBYUNBaEFnRHlKcTBDWkVoeDlkMnNCWGs5WGstOWc?oc=5",
+      "date": "2026-11-18T08:00:00.000Z",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "kind": "news",
+      "category": "Réglementation",
+      "sourceId": "prefecture-aude",
+      "sourceName": "Préfecture de l’Aude · arrêtés et réglementation",
+      "score": 49,
+      "city": "Aude"
+    },
+    {
       "id": "evenements-narbonne-RGVzIHNhY3MgcsOpdXRpbGlzYWJs",
       "title": "Des sacs réutilisables gratuits distribués sur le marché de Narbonne, voici quand en profiter - L'Indépendant",
       "description": "Des sacs réutilisables gratuits distribués sur le marché de Narbonne, voici quand en profiter &nbsp;&nbsp; L'Indépendant",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSWVrU0Y5dnRhSUJfbU42QzZoQVdJd3hybm9pRjNwT2stbDdiNTI0Nzl1c3BOWWJIN21qMk5uMmhJVjF3RnpMVTRBVXBYNjJ1UHdGUFdBdS1ZV3doTFY0UTNVX2pMM0RUVDlqankwSjFEUzlOd0RHTVhza0VQWVZ4cmQxMDNxUEpMQzB4dHVGVlJQeDdmOTJiS1p3T2YyaUFmeDNuaGtVN3RaRmFBM2JlVG1GLVRHTXhQUmExdk1DRUdQaWNUNGk0SU0zUFlDUkhyQThxcVRqV2tvQ0FU?oc=5",
-      "date": "2026-11-17T08:00:00.000Z",
-      "publishedAt": "2026-11-17T08:00:00.000Z",
-      "kind": "event",
-      "category": "Événements locaux",
-      "sourceId": "evenements-narbonne",
-      "sourceName": "Google Actualités · événements autour de Narbonne",
-      "score": 61,
-      "city": "Narbonne",
-      "latitude": 43.1843,
-      "longitude": 3.0031
-    },
-    {
-      "id": "evenements-narbonne-TmFyYm9ubmUgOiB2b3MgbWFyY2jD",
-      "title": "Narbonne : vos marchés changent de place jusqu’au 10 janvier, voici où les trouver - Le Journal Toulousain",
-      "description": "Narbonne : vos marchés changent de place jusqu’au 10 janvier, voici où les trouver &nbsp;&nbsp; Le Journal Toulousain",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUXA0MFBQYWlhZjNvYkVMNVFZNnJHc3BnYU5nS0FMVVNxQ05hMUp1d2FWbzNfc1dmZzhxcEFySC1iZHlHaTcxR1dwQnFyY1RqNHRGNTJuQnNpSWNkY0RJc1AtZ0dXbEVuNEJMbklib1R5c1d2ekQ3Y2h1bWJhQkdvdUZwUm0tajhpeVNPRG9MWWlZNnNNNV8wVzZYWjhNTXVrNFJkRlhVY2ItWHBNdXYzUms3RjYzeEMyUGNzNXpwY1ZtMlRURjVJbE5qVi1uT2ZGRlVqMHc5MDJlQnVxdXc?oc=5",
       "date": "2026-11-17T08:00:00.000Z",
       "publishedAt": "2026-11-17T08:00:00.000Z",
       "kind": "event",
@@ -940,15 +1080,31 @@
       "city": "Narbonne",
       "latitude": 43.1843,
       "longitude": 3.0031
+    },
+    {
+      "id": "evenements-narbonne-TmFyYm9ubmUgOiB2b3MgbWFyY2jD",
+      "title": "Narbonne : vos marchés changent de place jusqu’au 10 janvier, voici où les trouver - Le Journal Toulousain",
+      "description": "Narbonne : vos marchés changent de place jusqu’au 10 janvier, voici où les trouver &nbsp;&nbsp; Le Journal Toulousain",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUXA0MFBQYWlhZjNvYkVMNVFZNnJHc3BnYU5nS0FMVVNxQ05hMUp1d2FWbzNfc1dmZzhxcEFySC1iZHlHaTcxR1dwQnFyY1RqNHRGNTJuQnNpSWNkY0RJc1AtZ0dXbEVuNEJMbklib1R5c1d2ekQ3Y2h1bWJhQkdvdUZwUm0tajhpeVNPRG9MWWlZNnNNNV8wVzZYWjhNTXVrNFJkRlhVY2ItWHBNdXYzUms3RjYzeEMyUGNzNXpwY1ZtMlRURjVJbE5qVi1uT2ZGRlVqMHc5MDJlQnVxdXc?oc=5",
+      "date": "2026-11-17T08:00:00.000Z",
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "kind": "event",
+      "category": "Événements locaux",
+      "sourceId": "evenements-narbonne",
+      "sourceName": "Google Actualités · événements autour de Narbonne",
+      "score": 61,
+      "city": "Narbonne",
+      "latitude": 43.1843,
+      "longitude": 3.0031
     }
   ],
   "weather": {
-    "updatedAt": "2026-12-16T13:52:13.299Z",
+    "updatedAt": "2026-12-16T15:22:47.329Z",
     "days": [
       {
         "date": "2026-12-16",
         "code": 3,
-        "max": 15,
+        "max": 15.1,
         "min": 4.8,
         "precipitation": 10
       },
