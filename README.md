@@ -14,10 +14,11 @@ Les entrées dans `data/veille.json` sont des exemples explicitement fictifs jus
 
 ## Déploiement GitHub Pages
 
-1. Ouvrez **Settings → Pages** du dépôt et choisissez **GitHub Actions** comme source de publication.
-2. Dans **Settings → Actions → General → Workflow permissions**, autorisez les workflows à lire et écrire dans le dépôt. La collecte enregistre le JSON généré dans `data/veille.json`.
-3. Lancez **Actions → Collecte et déploiement de la veille → Run workflow** ou attendez la collecte quotidienne. Le premier lancement publie le site et remplace les données de démonstration.
-4. Le site sera disponible à l'adresse indiquée par l'environnement `github-pages` dans l'exécution du workflow.
+Le workflow tente d'activer GitHub Pages lors de sa première exécution, puis collecte les données et publie le site. Le premier lancement a lieu à chaque modification du code, sur déclenchement manuel ou au quotidien.
+
+Si GitHub Pages ne peut pas être activé automatiquement, ouvrez **Settings → Pages**, choisissez **GitHub Actions** comme source, puis relancez le workflow dans **Actions → Collecte et déploiement de la veille → Run workflow**.
+
+La collecte enregistre le JSON généré dans `data/veille.json`. Vérifiez dans **Settings → Actions → General → Workflow permissions** que les workflows peuvent lire et écrire dans le dépôt. Le site sera disponible à l'adresse indiquée par l'environnement `github-pages` dans l'exécution du workflow. La disponibilité de Pages pour un dépôt privé dépend de l'offre GitHub du compte.
 
 Le dépôt ne nécessite actuellement aucun secret. Si une future source exige une clé, ajoutez-la dans **Settings → Secrets and variables → Actions** et lisez-la depuis le workflow avec `${{ secrets.NOM_DU_SECRET }}` ; ne la stockez jamais dans les fichiers suivis par Git.
 
