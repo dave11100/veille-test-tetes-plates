@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f0e5">
-  <meta name="description" content="Tableau de bord de veille locale des Têtes Plates à Narbonne.">
+  <meta name="description" content="Tableau de bord de veille locale, concurrentielle et bière des Têtes Plates à Narbonne.">
   <title>Veille locale — Les Têtes Plates</title>
   <link rel="preconnect" href="https://unpkg.com">
   <link rel="preconnect" href="https://tile.openstreetmap.org">
@@ -30,7 +30,7 @@
       <div>
         <p class="eyebrow">NARBONNE · AUDE · OCCITANIE</p>
         <h1 id="page-title">Gardez un œil sur le coin.</h1>
-        <p class="intro-copy">Événements locaux et météo, réunis au même endroit pour préparer les prochaines sorties.</p>
+        <p class="intro-copy">Événements, concurrents et actualités de la bière : une veille de territoire mise à jour chaque semaine.</p>
       </div>
       <div class="weather-card" aria-live="polite">
         <span class="weather-icon" aria-hidden="true">☀</span>
@@ -44,23 +44,24 @@
     </section>
 
     <section class="section" id="evenements" aria-labelledby="events-title">
-      <div class="section-heading"><div><p class="eyebrow">À PROXIMITÉ</p><h2 id="events-title">Événements & actualités</h2></div><a class="text-link" href="#carte">Voir la carte ↓</a></div>
+      <div class="section-heading"><div><p class="eyebrow">VEILLE RÉCENTE</p><h2 id="events-title">Événements & actualités</h2></div><a class="text-link" href="#carte">Voir la carte ↓</a></div>
       <div class="toolbar">
-        <label class="search-box"><span class="sr-only">Rechercher dans les événements</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Rechercher un événement, une ville…" autocomplete="off"></label>
+        <label class="search-box"><span class="sr-only">Rechercher dans les événements et actualités</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Rechercher un événement, un sujet, une ville…" autocomplete="off"></label>
+        <label class="select-wrap"><span class="sr-only">Filtrer par objectif de veille</span><select id="category-filter"><option value="all">Tous les objectifs</option></select></label>
         <label class="select-wrap"><span class="sr-only">Filtrer par source</span><select id="source-filter"><option value="all">Toutes les sources</option></select></label>
         <label class="select-wrap"><span class="sr-only">Filtrer par statut</span><select id="status-filter"><option value="all">Tous les statuts</option><option value="todo">À traiter</option><option value="follow">Suivi</option><option value="ignored">Ignoré</option></select></label>
       </div>
       <div id="source-alert" class="source-alert" role="status" hidden></div>
       <div class="content-grid">
-        <div id="event-list" class="event-list" aria-live="polite"><p class="empty-state">Récupération des événements…</p></div>
+        <div id="event-list" class="event-list" aria-live="polite"><p class="empty-state">Récupération des actualités…</p></div>
         <aside id="carte" class="map-panel" aria-label="Carte des événements">
           <div class="map-heading"><div><p class="eyebrow">LE TERRITOIRE</p><h3>Autour de Narbonne</h3></div><span class="map-radius">Rayon 50 km</span></div>
-          <div id="map" class="map" role="application" aria-label="Carte interactive des événements autour de Narbonne"></div>
-          <p class="map-caption">Données cartographiques © OpenStreetMap · Points selon la localisation disponible</p>
+          <div id="map" class="map" role="application" aria-label="Carte interactive des éléments géolocalisés autour de Narbonne"></div>
+          <p class="map-caption">Données cartographiques © OpenStreetMap · Actualités sans ville identifiable exclues de la carte.</p>
         </aside>
       </div>
     </section>
-    <footer><span>Les Têtes Plates <span aria-hidden="true">·</span> Narbonne</span><span>Les informations sont collectées automatiquement, à vérifier auprès des organisateurs.</span></footer>
+    <footer><span>Les Têtes Plates <span aria-hidden="true">·</span> Narbonne</span><span>Veille actualisée chaque semaine · vérifier les informations auprès des sources.</span></footer>
   </main>
   <noscript><p class="noscript">Cette page a besoin de JavaScript pour afficher les données de veille.</p></noscript>
 </body>

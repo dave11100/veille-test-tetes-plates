@@ -23,11 +23,12 @@ function tag(item, name) {
 function stableId(source, title, url) {
   return `${source}-${Buffer.from(`${title}|${url}`).toString('base64url').slice(0, 28)}`;
 }
-function getLocation(text, locations) {
+function getLocation(text, source) {
   const normalized = text.toLocaleLowerCase('fr');
-  for (const [city, coordinates] of Object.entries(locations || {})) {
+  for (const [city, coordinates] of Object.entries(source.locations || {})) {
     if (normalized.includes(city.toLocaleLowerCase('fr'))) return { city, latitude: coordinates[0], longitude: coordinates[1] };
   }
+  if (source.mapFallback === false) return { city: source.defaultCity || null };
   return { city: 'Narbonne', latitude: config.lieu.latitude, longitude: config.lieu.longitude };
 }
 function relevance(text, source) {
@@ -45,16 +46,14 @@ function parseRss(xml, source) {
     const date = new Date(dateText);
     const publishedAt = Number.isNaN(date.getTime()) ? now.toISOString() : date.toISOString();
     const text = `${title} ${description}`;
-    const location = getLocation(text, source.locations);
-    return { id: stableId(source.id, title, url), title, description: description.slice(0, 380), url, date: publishedAt, publishedAt, category: source.category, sourceId: source.id, sourceName: source.name, score: relevance(text, source), ...location };
+    const location = getLocation(text, source);
+    return { id: stableId(source.id, title, url), title, description: description.slice(0, 380), url, date: publishedAt, publishedAt, kind: source.kind || 'event', category: source.category, sourceId: source.id, sourceName: source.name, score: relevance(text, source), ...location };
   }).filter((item) => item.title && item.url && new Date(item.date) >= cutoff);
 }
 async function collectRss(source) {
   const response = await timeout(source.url);
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  const xml = await response.text();
-  const events = parseRss(xml, source);
-  return events;
+  return parseRss(await response.text(), source);
 }
 
 const sourceStatuses = [];
@@ -92,8 +91,7 @@ for (const item of [...collected, ...previous.events.filter((event) => !sourceCo
   const key = `${item.title.toLocaleLowerCase('fr').replace(/[^\p{L}\p{N}]+/gu, ' ').trim()}|${item.city || ''}`;
   if (!unique.has(key) || (item.score || 0) > (unique.get(key).score || 0)) unique.set(key, item);
 }
-const events = [...unique.values()].filter((item) => new Date(item.date) >= cutoff).sort((a, b) => new Date(a.date) - new Date(b.date));
+const events = [...unique.values()].filter((item) => new Date(item.date) >= cutoff).sort((a, b) => new Date(b.date) - new Date(a.date));
 const result = { updatedAt: now.toISOString(), location: config.lieu, sources: sourceStatuses, events, weather };
 await writeFile(outputPath, `${JSON.stringify(result, null, 2)}\n`);
 console.log(`Écrit ${events.length} éléments dans data/veille.json`);
-if (sourceStatuses.some((source) => source.ok === false)) process.exitCode = 0;

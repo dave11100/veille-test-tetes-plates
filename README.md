@@ -1,50 +1,45 @@
 # Veille locale — Les Têtes Plates
 
-Tableau de bord statique de veille pour Les Têtes Plates à Narbonne. La première version rassemble des actualités liées aux événements et aux opportunités locales, ainsi que les prévisions météo à 7 jours. Aucun serveur ni secret API n'est requis.
+Tableau de bord statique de veille pour Les Têtes Plates à Narbonne. La collecte est planifiée chaque lundi à 06:17 UTC (08:17 à Narbonne en été, 07:17 en hiver) et peut également être lancée manuellement depuis GitHub Actions.
 
-## Prototype disponible
+## Veilles configurées
 
-- Deux flux Google Actualités configurables : événements autour de Narbonne et appels à buvettes/exposants dans l'Aude.
-- Prévisions météo à 7 jours d'Open-Meteo.
-- Tableau de bord responsive, recherche, carte Leaflet/OpenStreetMap, thème sombre et statuts « À traiter », « Suivi », « Ignoré » mémorisés dans le navigateur.
-- Collecte planifiée chaque jour à 06:17 UTC et déclenchement manuel depuis l'onglet **Actions**.
-- En cas d'échec d'une source, les dernières données collectées restent disponibles et l'interface signale l'indisponibilité.
+- Événements locaux et opportunités de buvettes/exposants dans le secteur Narbonne/Aude.
+- **Concurrence locale** : flux d’actualités ciblant brasseries, microbrasseries, bars à bière, ouvertures et nouveautés autour de Narbonne, dans l’Aude et l’Hérault.
+- **Marché de la bière** : actualités sur la bière artisanale, les brasseries et les tendances en France et en Occitanie.
+- Prévisions météo à 7 jours d’Open-Meteo.
 
-Les entrées dans `data/veille.json` sont des exemples explicitement fictifs jusqu'à la première collecte réussie. Les articles de flux RSS sont des actualités publiées, pas nécessairement les dates officielles des événements : vérifiez toujours les détails auprès des organisateurs.
+Le tableau de bord propose recherche, filtres par objectif/source/statut, carte des éléments géolocalisés, thème sombre et statuts « À traiter », « Suivi », « Ignoré » mémorisés dans le navigateur. Les articles sont triés par date de publication (et non par date réelle des événements) ; vérifiez toujours les informations auprès de leur source.
 
 ## Déploiement GitHub Pages
 
-Le workflow tente d'activer GitHub Pages lors de sa première exécution, puis collecte les données et publie le site. Le premier lancement a lieu à chaque modification du code, sur déclenchement manuel ou au quotidien.
+Le workflow tente d’activer GitHub Pages lors de son exécution. Si l’activation automatique échoue, ouvrez **Settings → Pages**, choisissez **GitHub Actions** comme source, puis relancez le workflow dans **Actions → Collecte et déploiement de la veille → Run workflow**.
 
-Si GitHub Pages ne peut pas être activé automatiquement, ouvrez **Settings → Pages**, choisissez **GitHub Actions** comme source, puis relancez le workflow dans **Actions → Collecte et déploiement de la veille → Run workflow**.
+La collecte enregistre le JSON généré dans `data/veille.json`. Vérifiez dans **Settings → Actions → General → Workflow permissions** que les workflows peuvent lire et écrire dans le dépôt. La disponibilité des Pages pour un dépôt privé dépend de l’offre GitHub du compte.
 
-La collecte enregistre le JSON généré dans `data/veille.json`. Vérifiez dans **Settings → Actions → General → Workflow permissions** que les workflows peuvent lire et écrire dans le dépôt. Le site sera disponible à l'adresse indiquée par l'environnement `github-pages` dans l'exécution du workflow. La disponibilité de Pages pour un dépôt privé dépend de l'offre GitHub du compte.
+## Configuration et ajout d’une source
 
-Le dépôt ne nécessite actuellement aucun secret. Si une future source exige une clé, ajoutez-la dans **Settings → Secrets and variables → Actions** et lisez-la depuis le workflow avec `${{ secrets.NOM_DU_SECRET }}` ; ne la stockez jamais dans les fichiers suivis par Git.
+- `config/veille.json` : objectifs, mots-clés, zones et durée de conservation.
+- `config/sources/*.json` : un fichier par flux RSS, avec `id`, `name`, `url`, `category`, `keywords`, `locations` et `enabled`. Pour ajouter un flux, copiez un fichier existant et personnalisez ces champs. `kind: "news"` décrit un article d'actualité ; `defaultCity` indique sa zone générale si aucun lieu précis n'est cité ; `mapFallback: false` évite de placer ces articles sur Narbonne par défaut.
+- `scripts/collect.mjs` : collecte RSS et météo, dédoublonnage, score de pertinence, suppression des informations anciennes et conservation des dernières données connues si une source échoue.
+- `.github/workflows/veille.yml` : collecte hebdomadaire (cron) et lancement manuel.
 
-## Configuration
-
-- `config/veille.json` : entreprise, coordonnées de Narbonne, rayon, zones, objectifs, mots-clés et durée de conservation.
-- `config/sources/*.json` : un fichier JSON par flux, avec identifiant, nom, URL RSS, catégorie, mots-clés et coordonnées des villes. Pour ajouter un flux RSS, copiez un fichier existant, changez son `id`, son nom et son URL. Les types pris en charge dans ce prototype sont `rss`.
-- `data/veille.json` : dernières données publiées ; ce fichier est actualisé par GitHub Actions.
-- `scripts/collect.mjs` : collecte RSS et météo, calcul de pertinence, suppression des doublons et conservation des dernières données connues en cas d'erreur.
-
-Les objectifs de veille sont déjà listés dans la configuration. Les autres thèmes (concurrence, marché de la bière, réglementation, location de salle et e-réputation), les sources locales officielles, les filtres détaillés et les exports seront ajoutés par étapes.
+Aucune clé API n’est actuellement requise. Si une future source en exige une, stockez-la dans **Settings → Secrets and variables → Actions**, jamais dans le dépôt.
 
 ## Développement local
 
-Aucune dépendance Node à installer. La page doit être servie via HTTP pour charger son fichier JSON :
+Aucune dépendance Node à installer. Servez le site via HTTP pour charger son fichier JSON :
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Puis ouvrez `http://localhost:8000`. Pour actualiser les données depuis un environnement Node.js 22 avec accès réseau :
+Puis ouvrez `http://localhost:8000`. Pour actualiser localement avec Node.js 22 et un accès réseau :
 
 ```sh
 node scripts/collect.mjs
 ```
 
-## Sources et respect des conditions d'utilisation
+## Sources et limites
 
-Les résultats Google Actualités proviennent de flux RSS publics ; Open-Meteo est utilisé sans clé. La carte et ses tuiles sont fournies par OpenStreetMap/Leaflet. Respectez les conditions de chaque service si vous ajoutez d'autres sources. Les données collectées constituent une aide à la veille et doivent être vérifiées avant toute décision commerciale ou réglementaire.
+Les nouvelles veilles utilisent des flux RSS publics Google Actualités ; météo via Open-Meteo. Ces recherches constituent un repérage général, pas une liste exhaustive de tous les concurrents du secteur. Les événements et tendances détectés, les informations commerciales et les réglementations doivent être vérifiés avant toute décision. Respectez les conditions de chaque service lors de l’ajout de sources.

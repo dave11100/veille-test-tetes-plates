@@ -23,29 +23,25 @@ function displayDate(value) {
   const date = new Date(value);
   return Number.isNaN(date.getTime()) ? 'Date non précisée' : new Intl.DateTimeFormat('fr-FR', { weekday: 'short', day: 'numeric', month: 'short' }).format(date);
 }
-function relativeDays(value) {
-  const date = new Date(value);
-  return Math.ceil((new Date(date.getFullYear(), date.getMonth(), date.getDate()) - new Date(new Date().getFullYear(), new Date().getMonth(), new Date().getDate())) / 86400000);
-}
 function renderHighlights() {
   const items = [...data.events].sort((a, b) => (b.score || 0) - (a.score || 0)).slice(0, 5);
   $('#highlight-count').textContent = `${items.length} info${items.length > 1 ? 's' : ''}`;
-  $('#highlights').innerHTML = items.length ? items.map((item) => `<article class="highlight-card"><div class="highlight-top"><span class="tag">${escapeText(item.category || 'À surveiller')}</span><span class="score">${item.score || 0} pts</span></div><h3>${escapeText(item.title)}</h3><p>${escapeText(item.city || 'Autour de Narbonne')} · ${escapeText(displayDate(item.date))}</p><a href="#evenements" data-event-link="${escapeText(item.id)}">Voir le détail →</a></article>`).join('') : '<p class="empty-state">Aucune information à retenir pour le moment.</p>';
+  $('#highlights').innerHTML = items.length ? items.map((item) => `<article class="highlight-card"><div class="highlight-top"><span class="tag">${escapeText(item.category || 'À surveiller')}</span><span class="score">${item.score || 0} pts</span></div><h3>${escapeText(item.title)}</h3><p>${escapeText(item.city || 'Autour de Narbonne')} · Publié ${escapeText(displayDate(item.publishedAt || item.date))}</p><a href="#evenements" data-event-link="${escapeText(item.id)}">Voir le détail →</a></article>`).join('') : '<p class="empty-state">Aucune information à retenir pour le moment.</p>';
 }
 function renderEvents() {
   const query = $('#search').value.trim().toLocaleLowerCase('fr');
   const source = $('#source-filter').value;
+  const category = $('#category-filter').value;
   const statusFilter = $('#status-filter').value;
   const statuses = readStatuses();
   const filtered = data.events.filter((item) => {
     const haystack = `${item.title} ${item.description} ${item.city} ${item.category}`.toLocaleLowerCase('fr');
-    return (!query || haystack.includes(query)) && (source === 'all' || item.sourceId === source) && (statusFilter === 'all' || (statuses[item.id] || '') === statusFilter);
+    return (!query || haystack.includes(query)) && (source === 'all' || item.sourceId === source) && (category === 'all' || item.category === category) && (statusFilter === 'all' || (statuses[item.id] || '') === statusFilter);
   });
   $('#event-list').innerHTML = filtered.length ? filtered.map((item) => {
-    const parts = dateParts(item.date);
-    const days = relativeDays(item.date);
+    const parts = dateParts(item.publishedAt || item.date);
     const status = statuses[item.id] || '';
-    return `<article class="event-card" id="event-${escapeText(item.id)}"><div class="event-date"><strong>${parts.day}</strong><span>${escapeText(parts.month)}</span></div><div class="event-info"><div class="event-meta"><span>${escapeText(item.city || 'Narbonne')}</span><span>·</span><span>${escapeText(item.category || 'Actualité locale')}</span>${days >= 0 && days <= 7 ? '<span class="soon-badge">7 prochains jours</span>' : ''}</div><h3><a href="${escapeText(item.url || '#')}" target="_blank" rel="noopener noreferrer">${escapeText(item.title)}</a></h3><p>${escapeText(item.description || 'Consulter la source pour en savoir plus.')}</p><div class="event-actions"><span class="event-source">Source : ${escapeText(item.sourceName || 'Veille locale')}</span><label><span class="sr-only">Statut : ${escapeText(item.title)}</span><select class="status-select" data-status-id="${escapeText(item.id)}"><option value="" ${!status ? 'selected' : ''}>À classer</option>${Object.entries(STATUSES).map(([key, label]) => `<option value="${key}" ${status === key ? 'selected' : ''}>${label}</option>`).join('')}</select></label></div></div></article>`;
+    return `<article class="event-card" id="event-${escapeText(item.id)}"><div class="event-date"><strong>${parts.day}</strong><span>${escapeText(parts.month)}</span></div><div class="event-info"><div class="event-meta"><span>${escapeText(item.city || 'Veille nationale')}</span><span>·</span><span>${escapeText(item.category || 'Actualité locale')}</span><span class="soon-badge">Publié</span></div><h3><a href="${escapeText(item.url || '#')}" target="_blank" rel="noopener noreferrer">${escapeText(item.title)}</a></h3><p>${escapeText(item.description || 'Consulter la source pour en savoir plus.')}</p><div class="event-actions"><span class="event-source">Source : ${escapeText(item.sourceName || 'Veille locale')}</span><label><span class="sr-only">Statut : ${escapeText(item.title)}</span><select class="status-select" data-status-id="${escapeText(item.id)}"><option value="" ${!status ? 'selected' : ''}>À classer</option>${Object.entries(STATUSES).map(([key, label]) => `<option value="${key}" ${status === key ? 'selected' : ''}>${label}</option>`).join('')}</select></label></div></div></article>`;
   }).join('') : '<p class="empty-state">Aucun résultat avec ces filtres.</p>';
   renderMap(filtered);
 }
@@ -67,8 +63,7 @@ function renderWeather() {
   const today = weather.days[0];
   $('#weather-summary').textContent = `${Math.round(today.max)}° / ${Math.round(today.min)}°`;
   $('#weather-detail').textContent = `Narbonne · ${today.precipitation ?? 0}% de pluie aujourd’hui`;
-  const icon = today.code >= 95 ? 'ϟ' : today.code >= 51 ? '☂' : today.code >= 1 ? '☁' : '☀';
-  $('.weather-icon').textContent = icon;
+  $('.weather-icon').textContent = today.code >= 95 ? 'ϟ' : today.code >= 51 ? '☂' : today.code >= 1 ? '☁' : '☀';
 }
 function renderSourceHealth() {
   const failures = data.sources.filter((source) => source.ok === false);
@@ -79,13 +74,15 @@ function renderSourceHealth() {
 }
 function initMap() {
   const element = $('#map');
-  if (!window.L) { element.innerHTML = '<p class="empty-state">La carte n’a pas pu être chargée. La liste des événements reste disponible.</p>'; return; }
+  if (!window.L) { element.innerHTML = '<p class="empty-state">La carte n’a pas pu être chargée. La liste des informations reste disponible.</p>'; return; }
   map = L.map(element, { scrollWheelZoom: false }).setView([43.1843, 3.0031], 9);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; OpenStreetMap', maxZoom: 19 }).addTo(map);
   markers = L.featureGroup().addTo(map);
 }
 function initFilters() {
+  const categories = [...new Set(data.events.map((event) => event.category).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'fr'));
   const sources = [...new Map(data.events.map((event) => [event.sourceId, { id: event.sourceId, name: event.sourceName }])).values()];
+  $('#category-filter').insertAdjacentHTML('beforeend', categories.map((category) => `<option value="${escapeText(category)}">${escapeText(category)}</option>`).join(''));
   $('#source-filter').insertAdjacentHTML('beforeend', sources.map((source) => `<option value="${escapeText(source.id)}">${escapeText(source.name)}</option>`).join(''));
 }
 async function loadData() {
@@ -118,6 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
   setTheme(savedTheme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
   initMap();
   $('#search').addEventListener('input', renderEvents);
+  $('#category-filter').addEventListener('change', renderEvents);
   $('#source-filter').addEventListener('change', renderEvents);
   $('#status-filter').addEventListener('change', renderEvents);
   $('#theme-toggle').addEventListener('click', () => setTheme(document.body.classList.contains('dark') ? 'light' : 'dark'));
