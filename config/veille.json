@@ -1,0 +1,9 @@
+{
+  "entreprise": "Les Têtes Plates",
+  "lieu": { "ville": "Narbonne", "latitude": 43.1843, "longitude": 3.0031, "rayonKm": 50 },
+  "zones": ["Narbonne", "Gruissan", "Port-la-Nouvelle", "Leucate", "Sigean", "Bages", "Fleury", "Lézignan-Corbières", "Capestang", "Béziers", "Carcassonne"],
+  "objectifs": ["Événements locaux", "Opportunités commerciales", "Concurrence", "Marché de la bière", "Réglementation", "Location de salle", "Actualité locale et e-réputation", "Météo et saisonnalité"],
+  "motsCles": ["festival", "fête", "marché", "buvette", "exposant", "concert", "salon", "bière", "brasserie", "bar", "Narbonne", "Gruissan", "Aude"],
+  "joursEvenements": 45,
+  "joursConservation": 30
+}

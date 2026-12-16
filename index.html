@@ -3,12 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Veille test têtes plates</title>
+  <meta name="theme-color" content="#f6f0e5">
+  <meta name="description" content="Tableau de bord de veille locale des Têtes Plates à Narbonne.">
+  <title>Veille locale — Les Têtes Plates</title>
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="preconnect" href="https://tile.openstreetmap.org">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="app.js"></script>
 </head>
 <body>
-  <main>
-    <h1>Bienvenue</h1>
-    <p>Votre projet HTML commence ici.</p>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="topbar">
+    <a class="brand" href="#haut" aria-label="Les Têtes Plates, accueil">
+      <span class="brand-mark" aria-hidden="true">TP</span>
+      <span><strong>Les Têtes Plates</strong><small>La veille du territoire</small></span>
+    </a>
+    <div class="top-actions">
+      <span id="updated-at" class="updated">Mise à jour…</span>
+      <button id="theme-toggle" class="icon-button" type="button" aria-label="Activer le thème sombre">☾</button>
+    </div>
+  </header>
+  <main id="contenu" class="layout">
+    <section class="intro" id="haut" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">NARBONNE · AUDE · OCCITANIE</p>
+        <h1 id="page-title">Gardez un œil sur le coin.</h1>
+        <p class="intro-copy">Événements locaux et météo, réunis au même endroit pour préparer les prochaines sorties.</p>
+      </div>
+      <div class="weather-card" aria-live="polite">
+        <span class="weather-icon" aria-hidden="true">☀</span>
+        <div><p class="weather-label">Météo à Narbonne</p><p id="weather-summary" class="weather-value">Chargement…</p><p id="weather-detail" class="weather-detail"></p></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="highlights-title">
+      <div class="section-heading"><div><p class="eyebrow">LE POINT RAPIDE</p><h2 id="highlights-title">À retenir cette semaine</h2></div><span id="highlight-count" class="count-pill">0 info</span></div>
+      <div id="highlights" class="highlight-grid"><p class="empty-state">Chargement des informations…</p></div>
+    </section>
+
+    <section class="section" aria-labelledby="events-title">
+      <div class="section-heading"><div><p class="eyebrow">À PROXIMITÉ</p><h2 id="events-title">Événements & actualités</h2></div><a class="text-link" href="#carte">Voir la carte ↓</a></div>
+      <div class="toolbar">
+        <label class="search-box"><span class="sr-only">Rechercher dans les événements</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Rechercher un événement, une ville…" autocomplete="off"></label>
+        <label class="select-wrap"><span class="sr-only">Filtrer par source</span><select id="source-filter"><option value="all">Toutes les sources</option></select></label>
+        <label class="select-wrap"><span class="sr-only">Filtrer par statut</span><select id="status-filter"><option value="all">Tous les statuts</option><option value="todo">À traiter</option><option value="follow">Suivi</option><option value="ignored">Ignoré</option></select></label>
+      </div>
+      <div id="source-alert" class="source-alert" role="status" hidden></div>
+      <div class="content-grid">
+        <div id="event-list" class="event-list" aria-live="polite"><p class="empty-state">Récupération des événements…</p></div>
+        <aside id="carte" class="map-panel" aria-label="Carte des événements">
+          <div class="map-heading"><div><p class="eyebrow">LE TERRITOIRE</p><h3>Autour de Narbonne</h3></div><span class="map-radius">Rayon 50 km</span></div>
+          <div id="map" class="map" role="application" aria-label="Carte interactive des événements autour de Narbonne"></div>
+          <p class="map-caption">Données cartographiques © OpenStreetMap · Points selon la localisation disponible</p>
+        </aside>
+      </div>
+    </section>
+    <footer><span>Les Têtes Plates <span aria-hidden="true">·</span> Narbonne</span><span>Les informations sont collectées automatiquement, à vérifier auprès des organisateurs.</span></footer>
   </main>
+  <noscript><p class="noscript">Cette page a besoin de JavaScript pour afficher les données de veille.</p></noscript>
 </body>
 </html>

@@ -1,0 +1,53 @@
+{
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "location": { "ville": "Narbonne", "latitude": 43.1843, "longitude": 3.0031, "rayonKm": 50 },
+  "sources": [
+    { "id": "evenements-narbonne", "name": "Google Actualités · événements autour de Narbonne", "ok": true, "checkedAt": "2026-12-16T00:00:00.000Z", "count": 1 },
+    { "id": "opportunites-aude", "name": "Google Actualités · buvettes et exposants dans l’Aude", "ok": true, "checkedAt": "2026-12-16T00:00:00.000Z", "count": 1 },
+    { "id": "meteo-open-meteo", "name": "Météo Open-Meteo", "ok": true, "checkedAt": "2026-12-16T00:00:00.000Z", "count": 7 }
+  ],
+  "events": [
+    {
+      "id": "demo-evenement-narbonne",
+      "title": "Exemple de veille — événement à Narbonne",
+      "description": "Entrée de démonstration : les éléments réels apparaîtront après la première collecte automatique. Vérifiez toujours les dates auprès de l’organisateur.",
+      "url": "https://www.narbonne.fr/",
+      "date": "2026-12-20T10:00:00.000Z",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "category": "Événements locaux",
+      "sourceId": "evenements-narbonne",
+      "sourceName": "Exemple de démonstration",
+      "score": 80,
+      "city": "Narbonne",
+      "latitude": 43.1843,
+      "longitude": 3.0031
+    },
+    {
+      "id": "demo-opportunite-aude",
+      "title": "Exemple de veille — opportunité pour une buvette",
+      "description": "Donnée fictive de démonstration, à ne pas considérer comme un appel réel. Les appels à exposants et buvettes seront collectés depuis les flux configurés.",
+      "url": "https://www.aude.fr/",
+      "date": "2026-12-22T10:00:00.000Z",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "category": "Opportunités commerciales",
+      "sourceId": "opportunites-aude",
+      "sourceName": "Exemple de démonstration",
+      "score": 68,
+      "city": "Gruissan",
+      "latitude": 43.1074,
+      "longitude": 3.0872
+    }
+  ],
+  "weather": {
+    "updatedAt": "2026-12-16T00:00:00.000Z",
+    "days": [
+      { "date": "2026-12-16", "code": 2, "max": 15, "min": 8, "precipitation": 10 },
+      { "date": "2026-12-17", "code": 3, "max": 14, "min": 7, "precipitation": 20 },
+      { "date": "2026-12-18", "code": 61, "max": 13, "min": 9, "precipitation": 65 },
+      { "date": "2026-12-19", "code": 1, "max": 15, "min": 8, "precipitation": 5 },
+      { "date": "2026-12-20", "code": 0, "max": 16, "min": 7, "precipitation": 0 },
+      { "date": "2026-12-21", "code": 2, "max": 14, "min": 7, "precipitation": 15 },
+      { "date": "2026-12-22", "code": 3, "max": 13, "min": 6, "precipitation": 25 }
+    ]
+  }
+}
