@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:33:47.503Z",
+  "updatedAt": "2026-12-16T13:35:13.280Z",
   "location": {
     "ville": "Narbonne",
     "latitude": 43.1843,
@@ -11,14 +11,14 @@
       "id": "evenements-narbonne",
       "name": "Google Actualités · événements autour de Narbonne",
       "ok": true,
-      "checkedAt": "2026-12-16T13:33:47.503Z",
+      "checkedAt": "2026-12-16T13:35:13.280Z",
       "count": 36
     },
     {
       "id": "opportunites-aude",
       "name": "Google Actualités · buvettes et exposants dans l’Aude",
       "ok": true,
-      "checkedAt": "2026-12-16T13:33:47.503Z",
+      "checkedAt": "2026-12-16T13:35:13.280Z",
       "count": 17
     }
   ],
@@ -820,7 +820,7 @@
     }
   ],
   "weather": {
-    "updatedAt": "2026-12-16T13:33:47.503Z",
+    "updatedAt": "2026-12-16T13:35:13.280Z",
     "days": [
       {
         "date": "2026-12-16",
