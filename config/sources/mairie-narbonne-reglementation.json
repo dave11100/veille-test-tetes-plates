@@ -1,13 +1,15 @@
 {
   "id": "mairie-narbonne-reglementation",
-  "name": "Ville de Narbonne · arrêtés et autorisations",
+  "name": "Ville de Narbonne · autorisations et occupation événementielle",
   "type": "rss",
   "kind": "news",
   "enabled": true,
-  "url": "https://news.google.com/rss/search?q=site%3Anarbonne.fr+%28buvette+OR+d%C3%A9bit+de+boissons+OR+alcool+OR+arr%C3%AAt%C3%A9+OR+autorisation+%C3%A9v%C3%A9nement%29&hl=fr&gl=FR&ceid=FR%3Afr",
-  "category": "Réglementation",
+  "url": "https://news.google.com/rss/search?q=site%3Anarbonne.fr+(buvette+OR+%22d%C3%A9bit+de+boissons%22+OR+%22vente+d%27alcool%22+OR+%22occupation+du+domaine+public%22+OR+%22autorisation+%C3%A9v%C3%A9nement%22+OR+%22salle+municipale%22)&hl=fr&gl=FR&ceid=FR:fr",
+  "category": "Réglementation · Narbonne",
   "defaultCity": "Narbonne",
   "mapFallback": false,
-  "keywords": ["Narbonne", "arrêté", "buvette", "débit de boissons", "alcool", "autorisation", "événement", "domaine public"],
-  "locations": { "Narbonne": [43.1843, 3.0031], "Gruissan": [43.1074, 3.0872], "Port-la-Nouvelle": [43.019, 3.05], "Leucate": [42.9106, 3.0293], "Sigean": [43.0284, 2.9815], "Fleury": [43.2301, 3.1398], "Lézignan-Corbières": [43.2008, 2.7581] }
+  "focusKeywords": ["buvette", "débit de boissons", "vente d'alcool", "occupation du domaine public", "autorisation événement", "salle municipale", "location salle"],
+  "keywords": ["Narbonne", "arrêté", "autorisation", "événement", "domaine public", "salle", "sécurité"],
+  "minScore": 25,
+  "locations": { "Narbonne": [43.1843, 3.0031] }
 }

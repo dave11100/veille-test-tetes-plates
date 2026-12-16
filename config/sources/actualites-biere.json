@@ -1,13 +1,15 @@
 {
   "id": "actualites-biere",
-  "name": "Google Actualités · bière artisanale et marché",
+  "name": "Veille métier · bière pression, blonde et artisanale",
   "type": "rss",
   "kind": "news",
   "enabled": true,
-  "url": "https://news.google.com/rss/search?q=(bi%C3%A8re+artisanale+OR+brasserie+artisanale+OR+march%C3%A9+de+la+bi%C3%A8re)+France+OR+Occitanie&hl=fr&gl=FR&ceid=FR:fr",
+  "url": "https://news.google.com/rss/search?q=(%22bi%C3%A8re+pression%22+OR+%22bi%C3%A8re+blonde%22+OR+%22tireuse+%C3%A0+bi%C3%A8re%22+OR+%22f%C3%BBt+de+bi%C3%A8re%22+OR+%22bi%C3%A8re+artisanale%22)+(prix+OR+vente+OR+distribution+OR+tendance+OR+consommation+OR+brasserie)&hl=fr&gl=FR&ceid=FR:fr",
   "category": "Marché de la bière",
   "defaultCity": "France / Occitanie",
   "mapFallback": false,
-  "keywords": ["bière artisanale", "brasserie", "marché de la bière", "prix", "tendance", "consommation", "Occitanie", "France", "houblon", "sans alcool"],
+  "focusKeywords": ["bière blonde", "bière pression", "tireuse à bière", "fût de bière", "bière artisanale", "prix bière", "vente bière", "distribution bière", "brasserie artisanale", "bière sans alcool"],
+  "keywords": ["prix", "vente", "distribution", "consommation", "tendance", "houblon", "Occitanie", "France"],
+  "minScore": 25,
   "locations": { "Narbonne": [43.1843, 3.0031], "Gruissan": [43.1074, 3.0872], "Sigean": [43.0284, 2.9815], "Leucate": [42.9106, 3.0293], "Béziers": [43.3442, 3.2158], "Capestang": [43.3272, 3.0445], "Fleury": [43.2301, 3.1398], "Lézignan-Corbières": [43.2008, 2.7581], "Carcassonne": [43.2130, 2.3491] }
 }

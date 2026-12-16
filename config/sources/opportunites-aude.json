@@ -1,10 +1,12 @@
 {
   "id": "opportunites-aude",
-  "name": "Google Actualités · buvettes et exposants dans l’Aude",
+  "name": "Veille commerciale · buvettes et vendeurs de bière",
   "type": "rss",
   "enabled": true,
-  "url": "https://news.google.com/rss/search?q=(appel+%C3%A0+exposants+OR+appel+%C3%A0+buvette+OR+march%C3%A9+de+No%C3%ABl+OR+f%C3%AAte+de+village)+Aude+OR+Narbonne&hl=fr&gl=FR&ceid=FR:fr",
+  "url": "https://news.google.com/rss/search?q=(%22appel+%C3%A0+buvette%22+OR+%22d%C3%A9bit+de+boissons%22+OR+%22appel+%C3%A0+exposants%22+OR+%22appel+%C3%A0+candidatures%22+OR+%22march%C3%A9+de+No%C3%ABl%22)+(festival+OR+f%C3%AAte+OR+march%C3%A9+OR+concert)+(%22Narbonne%22+OR+%22Aude%22+OR+%22Gruissan%22+OR+%22B%C3%A9ziers%22)&hl=fr&gl=FR&ceid=FR:fr",
   "category": "Opportunités commerciales",
-  "keywords": ["exposant", "buvette", "marché de Noël", "fête", "festival", "candidature", "inscription", "appel"],
-  "locations": { "Narbonne": [43.1843, 3.0031], "Gruissan": [43.1074, 3.0872], "Sigean": [43.0284, 2.9815], "Leucate": [42.9106, 3.0293], "Béziers": [43.3442, 3.2158], "Capestang": [43.3272, 3.0445], "Fleury": [43.2301, 3.1398], "Lézignan-Corbières": [43.2008, 2.7581], "Carcassonne": [43.2130, 2.3491] }
+  "focusKeywords": ["appel à buvette", "débit de boissons", "appel à exposants", "appel à candidatures", "marché de Noël", "fournisseur de boissons", "buvette événement", "vente de bière", "bar événementiel"],
+  "keywords": ["festival", "fête", "marché", "concert", "inscription", "candidature", "Narbonne", "Aude", "Gruissan"],
+  "minScore": 25,
+  "locations": { "Narbonne": [43.1843, 3.0031], "Gruissan": [43.1074, 3.0872], "Port-la-Nouvelle": [43.019, 3.05], "Sigean": [43.0284, 2.9815], "Leucate": [42.9106, 3.0293], "Béziers": [43.3442, 3.2158], "Capestang": [43.3272, 3.0445], "Fleury": [43.2301, 3.1398], "Lézignan-Corbières": [43.2008, 2.7581], "Carcassonne": [43.2130, 2.3491] }
 }

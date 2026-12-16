@@ -1,0 +1,15 @@
+{
+  "id": "location-salle-concurrence",
+  "name": "Veille métier · salles de réception autour de Narbonne",
+  "type": "rss",
+  "kind": "news",
+  "enabled": true,
+  "url": "https://news.google.com/rss/search?q=(%22location+de+salle%22+OR+%22salle+de+r%C3%A9ception%22+OR+%22salle+de+mariage%22+OR+%22lieu+%C3%A9v%C3%A9nementiel%22)+(Narbonne+OR+Aude+OR+Gruissan+OR+B%C3%A9ziers)&hl=fr&gl=FR&ceid=FR:fr",
+  "category": "Location de salle",
+  "defaultCity": "Aude / Hérault",
+  "mapFallback": false,
+  "focusKeywords": ["location de salle", "salle de réception", "salle de mariage", "lieu événementiel", "salle événementielle", "salle anniversaire", "tarif salle", "prix location salle"],
+  "keywords": ["ouverture", "tarif", "prix", "mariage", "séminaire", "Narbonne", "Aude", "Béziers"],
+  "minScore": 25,
+  "locations": { "Narbonne": [43.1843, 3.0031], "Gruissan": [43.1074, 3.0872], "Sigean": [43.0284, 2.9815], "Leucate": [42.9106, 3.0293], "Béziers": [43.3442, 3.2158], "Capestang": [43.3272, 3.0445], "Fleury": [43.2301, 3.1398], "Lézignan-Corbières": [43.2008, 2.7581], "Carcassonne": [43.2130, 2.3491] }
+}

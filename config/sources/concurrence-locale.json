@@ -1,13 +1,15 @@
 {
   "id": "concurrence-locale",
-  "name": "Google Actualités · brasseries et bars du secteur",
+  "name": "Veille métier · bars, brasseries et bière à Narbonne",
   "type": "rss",
   "kind": "news",
   "enabled": true,
-  "url": "https://news.google.com/rss/search?q=(brasserie+OR+microbrasserie+OR+bar+bi%C3%A8re+OR+bar-bus+OR+food-truck)+Narbonne+OR+Aude+OR+H%C3%A9rault&hl=fr&gl=FR&ceid=FR:fr",
+  "url": "https://news.google.com/rss/search?q=(brasserie+OR+microbrasserie+OR+%22bi%C3%A8re+pression%22+OR+%22bar+%C3%A0+bi%C3%A8re%22+OR+%22bar+%C3%A9v%C3%A9nementiel%22+OR+%22bar-bus%22)+(%22Narbonne%22+OR+%22Gruissan%22+OR+%22B%C3%A9ziers%22+OR+%22Aude%22)&hl=fr&gl=FR&ceid=FR:fr",
   "category": "Concurrence",
   "defaultCity": "Aude / Hérault",
   "mapFallback": false,
-  "keywords": ["brasserie", "microbrasserie", "bar", "bière", "ouverture", "nouveau", "promotion", "Narbonne", "Aude", "Hérault"],
+  "focusKeywords": ["brasserie", "microbrasserie", "bière pression", "bar à bière", "bar-bus", "bar événementiel", "tireuse", "fût de bière", "ouverture bar", "nouvelle bière"],
+  "keywords": ["ouverture", "nouveau", "promotion", "prix", "Narbonne", "Gruissan", "Béziers", "Aude", "Hérault"],
+  "minScore": 25,
   "locations": { "Narbonne": [43.1843, 3.0031], "Gruissan": [43.1074, 3.0872], "Sigean": [43.0284, 2.9815], "Leucate": [42.9106, 3.0293], "Béziers": [43.3442, 3.2158], "Capestang": [43.3272, 3.0445], "Fleury": [43.2301, 3.1398], "Lézignan-Corbières": [43.2008, 2.7581], "Carcassonne": [43.2130, 2.3491] }
 }

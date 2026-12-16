@@ -1,0 +1,15 @@
+{
+  "id": "mentions-tetes-plates",
+  "name": "Veille de marque · Les Têtes Plates à Narbonne",
+  "type": "rss",
+  "kind": "news",
+  "enabled": true,
+  "url": "https://news.google.com/rss/search?q=%22Les+T%C3%AAtes+Plates%22+OR+%22T%C3%AAtes+Plates%22+Narbonne+OR+Aude&hl=fr&gl=FR&ceid=FR:fr",
+  "category": "Mentions de la marque",
+  "defaultCity": "Narbonne",
+  "mapFallback": false,
+  "focusKeywords": ["les têtes plates", "têtes plates", "tetes plates"],
+  "keywords": ["Narbonne", "bar", "bière", "événement", "avis"],
+  "minScore": 25,
+  "locations": { "Narbonne": [43.1843, 3.0031] }
+}

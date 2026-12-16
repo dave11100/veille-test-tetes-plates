@@ -1,10 +1,12 @@
 {
   "id": "evenements-narbonne",
-  "name": "Google Actualités · événements autour de Narbonne",
+  "name": "Veille sorties · événements adaptés au bar-bus",
   "type": "rss",
   "enabled": true,
-  "url": "https://news.google.com/rss/search?q=(festival+OR+f%C3%AAte+OR+march%C3%A9+OR+concert+OR+agenda)+Narbonne&hl=fr&gl=FR&ceid=FR:fr",
+  "url": "https://news.google.com/rss/search?q=(festival+OR+f%C3%A9ria+OR+concert+OR+%22f%C3%AAte+de+village%22+OR+%22march%C3%A9+nocturne%22+OR+%22f%C3%AAte+votive%22+OR+%22%C3%A9v%C3%A9nement+sportif%22)+(%22Narbonne%22+OR+%22Gruissan%22+OR+%22Port-la-Nouvelle%22+OR+%22Leucate%22+OR+%22Sigean%22+OR+%22B%C3%A9ziers%22+OR+%22Aude%22)&hl=fr&gl=FR&ceid=FR:fr",
   "category": "Événements locaux",
-  "keywords": ["festival", "fête", "marché", "concert", "salon", "agenda", "Narbonne", "Gruissan", "Aude"],
-  "locations": { "Narbonne": [43.1843, 3.0031], "Gruissan": [43.1074, 3.0872], "Sigean": [43.0284, 2.9815], "Leucate": [42.9106, 3.0293], "Béziers": [43.3442, 3.2158], "Capestang": [43.3272, 3.0445], "Fleury": [43.2301, 3.1398], "Lézignan-Corbières": [43.2008, 2.7581], "Carcassonne": [43.2130, 2.3491] }
+  "focusKeywords": ["festival", "féria", "fête votive", "fête de village", "concert", "marché nocturne", "événement sportif", "événement plein air"],
+  "keywords": ["buvette", "bar", "bière", "bar-bus", "exposant", "inscription", "Narbonne", "Gruissan", "Aude"],
+  "minScore": 25,
+  "locations": { "Narbonne": [43.1843, 3.0031], "Gruissan": [43.1074, 3.0872], "Port-la-Nouvelle": [43.019, 3.05], "Sigean": [43.0284, 2.9815], "Leucate": [42.9106, 3.0293], "Béziers": [43.3442, 3.2158], "Capestang": [43.3272, 3.0445], "Fleury": [43.2301, 3.1398], "Lézignan-Corbières": [43.2008, 2.7581], "Carcassonne": [43.2130, 2.3491] }
 }
