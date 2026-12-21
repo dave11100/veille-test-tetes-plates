@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:55:37.685Z",
+  "updatedAt": "2026-12-21T07:39:40.032Z",
   "location": {
     "ville": "Narbonne",
     "latitude": 43.1843,
@@ -11,92 +11,135 @@
       "id": "actualites-biere",
       "name": "Veille métier · bière pression, blonde et artisanale",
       "ok": true,
-      "checkedAt": "2026-12-16T15:55:37.685Z",
-      "count": 4
+      "checkedAt": "2026-12-21T07:39:40.032Z",
+      "count": 6
     },
     {
       "id": "concurrence-locale",
       "name": "Veille métier · bars, brasseries et bière à Narbonne",
       "ok": true,
-      "checkedAt": "2026-12-16T15:55:37.685Z",
+      "checkedAt": "2026-12-21T07:39:40.032Z",
       "count": 1
     },
     {
       "id": "evenements-narbonne",
       "name": "Veille sorties · événements adaptés au bar-bus",
       "ok": true,
-      "checkedAt": "2026-12-16T15:55:37.685Z",
+      "checkedAt": "2026-12-21T07:39:40.032Z",
       "count": 22
     },
     {
       "id": "legifrance-alcool",
       "name": "Légifrance · règles applicables aux activités",
       "ok": true,
-      "checkedAt": "2026-12-16T15:55:37.685Z",
+      "checkedAt": "2026-12-21T07:39:40.032Z",
       "count": 0
     },
     {
       "id": "location-salle-concurrence",
       "name": "Veille métier · salles de réception autour de Narbonne",
       "ok": true,
-      "checkedAt": "2026-12-16T15:55:37.685Z",
+      "checkedAt": "2026-12-21T07:39:40.032Z",
       "count": 0
     },
     {
       "id": "mairie-narbonne-reglementation",
       "name": "Ville de Narbonne · autorisations et occupation événementielle",
       "ok": true,
-      "checkedAt": "2026-12-16T15:55:37.685Z",
+      "checkedAt": "2026-12-21T07:39:40.032Z",
       "count": 0
     },
     {
       "id": "mentions-tetes-plates",
       "name": "Veille de marque · Les Têtes Plates à Narbonne",
       "ok": true,
-      "checkedAt": "2026-12-16T15:55:37.685Z",
+      "checkedAt": "2026-12-21T07:39:40.032Z",
       "count": 0
     },
     {
       "id": "opportunites-aude",
       "name": "Veille commerciale · buvettes et vendeurs de bière",
       "ok": true,
-      "checkedAt": "2026-12-16T15:55:37.685Z",
-      "count": 23
+      "checkedAt": "2026-12-21T07:39:40.032Z",
+      "count": 27
     },
     {
       "id": "prefecture-aude",
       "name": "Préfecture de l’Aude · règles locales pour événements",
       "ok": true,
-      "checkedAt": "2026-12-16T15:55:37.685Z",
-      "count": 1
+      "checkedAt": "2026-12-21T07:39:40.032Z",
+      "count": 2
     },
     {
       "id": "service-public-licences",
       "name": "Service-Public.fr · licences, buvettes et événements",
       "ok": true,
-      "checkedAt": "2026-12-16T15:55:37.685Z",
+      "checkedAt": "2026-12-21T07:39:40.032Z",
       "count": 0
     }
   ],
   "events": [
     {
-      "id": "evenements-narbonne-Q2hhbnRhbCBHb3lhIMOgIELDqXpp",
-      "title": "Chantal Goya à Béziers 2027 | Marie-Rose : billetterie du concert - jds.fr",
-      "description": "Chantal Goya à Béziers 2027 | Marie-Rose : billetterie du concert &nbsp;&nbsp; jds.fr",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlJ3RU5Bc2p2QnB4OG83MVh1cS11OUxvblRVdVFBdXZaSTZuMXg4WlJZalBTbS1ZQ2Y2Tml6QkRlUV92b0VieUpnVWh2dmo5NXFfYnFkS0E1cTg3a2xEOHV6NFNMRW5INnNQMzQ2Rk1TZzBMcHJFZC0yX295NUFYdGZXV3dwYS1walZrZlJGbDFXbUJFa3dseWRrZWhtWG00eEQ1Ymk4R2M?oc=5",
-      "date": "2026-12-16T03:36:52.000Z",
-      "publishedAt": "2026-12-16T03:36:52.000Z",
+      "id": "opportunites-aude-VW4gbWFyY2jDqSBkZSBOb8OrbCBj",
+      "title": "Un marché de Noël créatif à Saint-Nazaire-d'Aude - L'Indépendant",
+      "description": "Un marché de Noël créatif à Saint-Nazaire-d'Aude &nbsp;&nbsp; L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTkJHTWJoZS1mNF9mSW9sSUlYRXp4cm9EakhpUVM4UHhkdzVhNjEzTWw4cWFmMUcxUW5PMHI5VTY0WTlrWTNSNFcwY3JRZXNzR3NaUGZPNGVnV3lZWTc5b3RvM1hiTzhsd0Z6SnVmM1ltdklNQlM2WExOZkxWamNwRTBPZ3FWd2dGTWo4ZUx4Zlprcm5FS1FuX2Vidmo0UlZn?oc=5",
+      "date": "2026-12-18T16:51:00.000Z",
+      "publishedAt": "2026-12-18T16:51:00.000Z",
+      "kind": "event",
+      "category": "Opportunités commerciales",
+      "sourceId": "opportunites-aude",
+      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
+      "score": 39,
+      "relevanceReasons": [
+        "marché de Noël",
+        "marché",
+        "Aude"
+      ],
+      "city": "Narbonne",
+      "latitude": 43.1843,
+      "longitude": 3.0031
+    },
+    {
+      "id": "evenements-narbonne-VW4gY29uY2VydCBjb25zYWNyw6kg",
+      "title": "Un concert consacré aux plus belles musiques de films à l’Annexe, à Narbonne - L'Indépendant",
+      "description": "Un concert consacré aux plus belles musiques de films à l’Annexe, à Narbonne &nbsp;&nbsp; L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVzBVRkZKcHotOVBDV2xwSm1mM2FhUHIwTEZtWV9TekVwUzk5MUJXV290SEdmR2s0bUF4ZU5HQlJlb2dQZmN6RGJxN0JnQ3FvZHpjUkozdnhDY3JMamFVVDZyV2syRzlPZlluTGJHRlFOZ3JlUWVQblFGNU5kWGtvXzZPUnFxaUw3eEhWSDVmdWYzNnl2X0tONXFsVm10V0RieTBkX2p1YmxpdjNRMXU5djUzWmR0X3FqTy0xUTdxck1Dc1Uz?oc=5",
+      "date": "2026-12-17T10:12:00.000Z",
+      "publishedAt": "2026-12-17T10:12:00.000Z",
       "kind": "event",
       "category": "Événements locaux",
       "sourceId": "evenements-narbonne",
       "sourceName": "Veille sorties · événements adaptés au bar-bus",
-      "score": 36,
+      "score": 41,
       "relevanceReasons": [
-        "concert"
+        "concert",
+        "Narbonne"
       ],
-      "city": "Béziers",
-      "latitude": 43.3442,
-      "longitude": 3.2158
+      "city": "Narbonne",
+      "latitude": 43.1843,
+      "longitude": 3.0031
+    },
+    {
+      "id": "opportunites-aude-TWFyY2jDqSBkZSBOb8OrbCDDoCBD",
+      "title": "Marché de Noël à Cuxac-d’Aude - L'Indépendant",
+      "description": "Marché de Noël à Cuxac-d’Aude &nbsp;&nbsp; L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2xVOVBDdXUtZVNocm9RMElTS0szczQtMm1oUzJjN3lDR2tEeWxseWY3bW9yc2RJQndvc1I5MEpwYVJkeGZEM0paSlBRdjVpS0VVT0MxbmllaEJ6STBCRzI2Z08yQTFoX2ZiTkh3R2M5VGl4LW1sQmc1c0l6Q0JQTU1iVHdRakE?oc=5",
+      "date": "2026-12-17T10:02:00.000Z",
+      "publishedAt": "2026-12-17T10:02:00.000Z",
+      "kind": "event",
+      "category": "Opportunités commerciales",
+      "sourceId": "opportunites-aude",
+      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
+      "score": 39,
+      "relevanceReasons": [
+        "marché de Noël",
+        "marché",
+        "Aude"
+      ],
+      "city": "Narbonne",
+      "latitude": 43.1843,
+      "longitude": 3.0031
     },
     {
       "id": "opportunites-aude-TUFSQ0jDiSBERSBOT8OLTCBUYWxh",
@@ -136,24 +179,22 @@
       "city": "France / Occitanie"
     },
     {
-      "id": "evenements-narbonne-TWljaGVsIEpvbmFzeiBlbiBjb25j",
-      "title": "Michel Jonasz en concert à la Narbonne Arena - jds.fr",
-      "description": "Michel Jonasz en concert à la Narbonne Arena &nbsp;&nbsp; jds.fr",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU0lHeE5ZVEtLM1Q1VEUxWWxuNjZESW02X3hMRk5vVWJuU1VxSm9aU3pQQTVMSGw1SXNSTnBkMjBBRXRoaGNYWUV2Tm1rT1dFd2U3dUdjeEJOM0kwajdHMUQtVnFGeHl4ZUNzTktiRGZRNE5COE92dlBTQzViQ2xvRkllVTRBVzZSbTNQcGNtbWU3Y29qc2NTUlp5aTkySkV6eTB0ZzRn?oc=5",
-      "date": "2026-12-15T09:39:50.000Z",
-      "publishedAt": "2026-12-15T09:39:50.000Z",
-      "kind": "event",
-      "category": "Événements locaux",
-      "sourceId": "evenements-narbonne",
-      "sourceName": "Veille sorties · événements adaptés au bar-bus",
-      "score": 41,
+      "id": "actualites-biere-TGVzIHZlbnRlcyBkZSBiacOocmUg",
+      "title": "Les ventes de bière artisanale reculent de 4 % aux États-Unis en novembre, davantage que l’ensemble du marché - Vinetur",
+      "description": "Les ventes de bière artisanale reculent de 4 % aux États-Unis en novembre, davantage que l’ensemble du marché &nbsp;&nbsp; Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVlhvTGxDS09Va3pab3MwZWpSZHZPSTVGVHU4QU1pSWlrRjg5VWdPNTRXWmhNTUNHd01EZTlvYzFSLXc1d3RsYlJtYUtOc1BSMmZLY1ZOZm9DNFFmOWYxTndDWWVCcXppVjZFRlp0ajJqWjUzX2IxZXZlZnhDLUEzUm5ZVEJWRDNQS19xb1d2dDczbWY5eGRZUml5SDd3d1d2eDFlNVVZYWlmS0JPMF81a3VMVXlhV3U0b0dSV3B6RWhVbDQ5WE9B0gHMAUFVX3lxTE9tR2FMaFZwUHk2RElMa3ZPX0FEOXNmZURUMjRUQlItM3Utb09Hc0Vxa3VzSW4yUlIwRGwtbUJSM2JSSF9NZXd2cFlzc0hJcUdnMUxlcW1OSllDVHBiUHJiU0hoeUlONUJGMWM0dktZWDBkT0w0ZVM5TmdIVG9pcmFDeFp5ZDJJS3BZUFVYS3JRZ0x5SFdnNkRFZ3NuSmxITkxDS3hjZEl1X1Z3SWo4aUgzM01ld1FwVG1YVzVhNEp3YkFxcjRqN1paQWNSaQ?oc=5",
+      "date": "2026-12-15T15:56:26.000Z",
+      "publishedAt": "2026-12-15T15:56:26.000Z",
+      "kind": "news",
+      "category": "Marché de la bière",
+      "sourceId": "actualites-biere",
+      "sourceName": "Veille métier · bière pression, blonde et artisanale",
+      "score": 34,
       "relevanceReasons": [
-        "concert",
-        "Narbonne"
+        "bière artisanale",
+        "vente"
       ],
-      "city": "Narbonne",
-      "latitude": 43.1843,
-      "longitude": 3.0031
+      "city": "France / Occitanie"
     },
     {
       "id": "opportunites-aude-IkNoYXVkcyBsZXMgbWFycm9ucyDD",
@@ -171,6 +212,26 @@
         "marché de Noël",
         "marché",
         "Narbonne"
+      ],
+      "city": "Narbonne",
+      "latitude": 43.1843,
+      "longitude": 3.0031
+    },
+    {
+      "id": "opportunites-aude-TWFyY2jDqSBkZSBOb8OrbCBhbmlt",
+      "title": "Marché de Noël animé - Le Petit Journal",
+      "description": "Marché de Noël animé &nbsp;&nbsp; Le Petit Journal",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVC1hc0JJbkl1RldmUGowS1VrWHlzaWdPVXR2ZEQ5QzZyZHVTMHNKanVtR3dDSWlPR25oTS1NZ0FkRkZuTXh3WUVzaEs4NlFMRGhxVXRtZ2RuYXJoNjV2YkhBVlgtY2ZuSTByaDAwRGJ0Qy1ZM3JGdXlWc3BPZlpqaFlZX3dWVmUzTzlzRWllLTlUbFJhc1VfY1RpTG9zc1ljcW9QMzFZTGhEVWdTb2s40gG0AUFVX3lxTE9XRHFHQ1ROY2tteUpyRklBWk1yc2RNUDIwQUI0VTE1LW1IMjhHdzlSRXZWVmZtY3dVc01QZkhySjhQbDQ2Rkw0WE05RFE2ak9HVWlWWXE5dVZvUFh5cUJqczNOUTZmVDhmc05HR2RuRHpPTlNESjZMLVlMWGRkcnhtb1B5RjhZRS1xYmsyU0pGQ2dOWFM2SjdvTTVSajRQZjlVQlpHOGRKcUc1N3EtcjJHazhoVw?oc=5",
+      "date": "2026-12-14T21:50:57.000Z",
+      "publishedAt": "2026-12-14T21:50:57.000Z",
+      "kind": "event",
+      "category": "Opportunités commerciales",
+      "sourceId": "opportunites-aude",
+      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
+      "score": 34,
+      "relevanceReasons": [
+        "marché de Noël",
+        "marché"
       ],
       "city": "Narbonne",
       "latitude": 43.1843,
@@ -198,54 +259,12 @@
       "longitude": 3.0031
     },
     {
-      "id": "evenements-narbonne-TWF0YWNhbXAgRmVzdGl2YWwgMjAy",
-      "title": "Matacamp Festival 2027 - Gruissan : dates, programmation, billetterie - jds.fr",
-      "description": "Matacamp Festival 2027 - Gruissan : dates, programmation, billetterie &nbsp;&nbsp; jds.fr",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMnI0ZlFPYnhOQlVQTDJ3T3JKVWhoQkNZNV9YZWI0TDdkZFRLZVFNRnNpS2M0WVEwNmFtZkc1c3MwSTZQcWVsWWhHZjE2MVpEX1l3V3VJUWxlTXEtZm1SeEdlUzlZMUFWOHFfWkc4dWo0XzliSENMRGNSbTJnVjYxRGh5SUtnUQ?oc=5",
-      "date": "2026-12-13T14:27:33.000Z",
-      "publishedAt": "2026-12-13T14:27:33.000Z",
-      "kind": "event",
-      "category": "Événements locaux",
-      "sourceId": "evenements-narbonne",
-      "sourceName": "Veille sorties · événements adaptés au bar-bus",
-      "score": 41,
-      "relevanceReasons": [
-        "festival",
-        "Gruissan"
-      ],
-      "city": "Gruissan",
-      "latitude": 43.1074,
-      "longitude": 3.0872
-    },
-    {
-      "id": "opportunites-aude-NyBpZMOpZXMgc29ydGllcyDDoCBO",
-      "title": "7 idées sorties à Narbonne ce week-end du 11 au 13 décembre : marché de Noël, concert et escapade en mer, vous n'avez aucune raison de rester chez vous - jds.fr",
-      "description": "7 idées sorties à Narbonne ce week-end du 11 au 13 décembre : marché de Noël, concert et escapade en mer, vous n'avez aucune raison de rester chez vous &nbsp;&nbsp; jds.fr",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQjM4V1piRXFfeGMwbFRDVWQ3bVZ4T05TbXVwcTJLZlNLRTRGWFhsSldkbVgwZXM5Y21kVTlOZmMyX3E4WVkyM2dodkROdE9MVXo1c09uNjBhclJybm51OFNlMjFDakZUMVVSLU91eG1mMHNIQ3RJQzRINENiaGg0N3NQLVF6MkJDQjVmQWZBX0JOaTJ2ODhvQ25zcUQtYWQzOVJuVWVOWEdMa1VGTC1kczdVaE5MbTI3NFMtcG1PSQ?oc=5",
-      "date": "2026-12-13T14:02:46.000Z",
-      "publishedAt": "2026-12-13T14:02:46.000Z",
-      "kind": "event",
-      "category": "Opportunités commerciales",
-      "sourceId": "opportunites-aude",
-      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
-      "score": 51,
-      "relevanceReasons": [
-        "marché de Noël",
-        "marché",
-        "concert",
-        "Narbonne"
-      ],
-      "city": "Narbonne",
-      "latitude": 43.1843,
-      "longitude": 3.0031
-    },
-    {
       "id": "evenements-narbonne-Q2Ugd2Vlay1lbmQgw6AgQsOpemll",
       "title": "Ce week-end à Béziers, 7 idées sorties pour le 11 au 13 décembre : marché de Noël, festival canin et concert d'une oscarisée - jds.fr",
       "description": "Ce week-end à Béziers, 7 idées sorties pour le 11 au 13 décembre : marché de Noël, festival canin et concert d'une oscarisée &nbsp;&nbsp; jds.fr",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORjZEaVlfNWlCOGhod3hramhxWllTcDZpUW9sWXJnSmVHeWJVd1BCUHhMd3BNbmpPNk9QYUdVR0lKRWhpWHZ6Z2RZVkhkMllIdzhuVjdKYXVZa29wc1B5WkppZ1dqZlhUcTVJRDVaaElvLU1lZ29YcGFKX1BoRG1TX21GQ0gxR01pcWFURTZHOTBQVFlIZ0puR2RXcHZOQ3NUQnFJTk9UUHVrNmY1U093eG93?oc=5",
-      "date": "2026-12-12T17:18:13.000Z",
-      "publishedAt": "2026-12-12T17:18:13.000Z",
+      "date": "2026-12-13T08:00:00.000Z",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
       "kind": "event",
       "category": "Événements locaux",
       "sourceId": "evenements-narbonne",
@@ -260,23 +279,45 @@
       "longitude": 3.2158
     },
     {
-      "id": "evenements-narbonne-VG91dG91ZmVzdCA6IMOgIELDqXpp",
-      "title": "Toutoufest : à Béziers, les chiens ont aussi droit à leur festival de Noël - Echo des Tribunes",
-      "description": "Toutoufest : à Béziers, les chiens ont aussi droit à leur festival de Noël &nbsp;&nbsp; Echo des Tribunes",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdGlqaFRkd0M2U05PZnI4Y1RHbEtxRzBseVVab2RUOGJKakQ3clV3NHBNc09QaGZaSHdiVnVuMEpKcmQtN0dXaHdDV1JMMTlPdDlHWUItT3NYaVJPQVUtV25JQThTa1lSX21PWjdCTmZwN3ByeHZvVHh1c0pBLVFxN082OGlPeWhqNU5aOV9WbGtFZzZwUk5zM1VZZ3pPRUlMaWxjUlQ2amdicVJmRWxWVi1aWlhsME04Y1Z3aHV3aWQ?oc=5",
-      "date": "2026-12-12T17:06:00.000Z",
-      "publishedAt": "2026-12-12T17:06:00.000Z",
+      "id": "opportunites-aude-TEVTIE5BREFMRVRTIOKAkyBNQVJD",
+      "title": "LES NADALETS – MARCHÉ DE NOËL Gruissan – 13 décembre 2026 - Unidivers",
+      "description": "LES NADALETS – MARCHÉ DE NOËL Gruissan – 13 décembre 2026 &nbsp;&nbsp; Unidivers",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaXE3ZmQ1bUVDVjhhSHprckltbjBrU0Vyd2RiblpBT05faG0wUWltU2IzT1UtcWZBS2pfMG01VVJtNV84NEhjVkppTkMteTdaQ3FRVUFEa1dVOUpTaGlQU19HQXVZUDF6dGlZLWNXUnRUX1pJbHc1bjk0X0JyUjA0YWRDMnRqNEU?oc=5",
+      "date": "2026-12-13T08:00:00.000Z",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
       "kind": "event",
-      "category": "Événements locaux",
-      "sourceId": "evenements-narbonne",
-      "sourceName": "Veille sorties · événements adaptés au bar-bus",
-      "score": 36,
+      "category": "Opportunités commerciales",
+      "sourceId": "opportunites-aude",
+      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
+      "score": 46,
       "relevanceReasons": [
-        "festival"
+        "marché de Noël",
+        "marché",
+        "Gruissan"
       ],
-      "city": "Béziers",
-      "latitude": 43.3442,
-      "longitude": 3.2158
+      "city": "Gruissan",
+      "latitude": 43.1074,
+      "longitude": 3.0872
+    },
+    {
+      "id": "opportunites-aude-TUFSQ0jDiSBERSBOT8OLTCBERSBM",
+      "title": "MARCHÉ DE NOËL DE LA MAISON LAMOURELLE Carcassonne – 13 décembre 2026 - Unidivers",
+      "description": "MARCHÉ DE NOËL DE LA MAISON LAMOURELLE Carcassonne – 13 décembre 2026 &nbsp;&nbsp; Unidivers",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOWpUMXhOTUVRUG9nNENXbm9nbUNWWFBXclBySFBSQkJudEo1VkVYVF9zUU1sY2U1clhYSGx4TVN4eTNHTHRYaUttY1RmMGdqNlBvRHRSXzNJblgxS0RjM0hnWi1ReVBteUdObEs2WVNVcXM3TXBTYnRVRGVtSE9yNkQzVnkzRVlwMGhZYmpjeWhUbjRpMUR5X2Zn?oc=5",
+      "date": "2026-12-13T08:00:00.000Z",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "kind": "event",
+      "category": "Opportunités commerciales",
+      "sourceId": "opportunites-aude",
+      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
+      "score": 41,
+      "relevanceReasons": [
+        "marché de Noël",
+        "marché"
+      ],
+      "city": "Carcassonne",
+      "latitude": 43.213,
+      "longitude": 2.3491
     },
     {
       "id": "opportunites-aude-TmFyYm9ubmUtUGxhZ2UgOiBsZXMg",
@@ -320,52 +361,51 @@
       "longitude": 3.0031
     },
     {
-      "id": "evenements-narbonne-Q29uY2VydCBEZSBOb8OrbCDigJMg",
-      "title": "Concert De Noël – Chants Mêlés - JDS.fr",
-      "description": "Concert De Noël – Chants Mêlés &nbsp;&nbsp; JDS.fr",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUTdFeS1RanEycmE0ellaY1A4Tk9NWVRVOXhTaUUzSTNQelhhMHFpM3JLdGZKTWJNaWRwWXVoeVF5Y25MSW10aVdrSWFLNFprQmk0UTZZMjJ1YVB2RER4WDJfWUtZejdhVENtMEU1RmR3VFI5OFNQa3NxajhPR0VhUnpUUS1XTFhIMVo1OTJqQkVHQWFOd2Rn?oc=5",
-      "date": "2026-12-11T20:47:18.000Z",
-      "publishedAt": "2026-12-11T20:47:18.000Z",
+      "id": "evenements-narbonne-TWljaGVsIEpvbmFzeiBlbiBjb25j",
+      "title": "Michel Jonasz en concert à la Narbonne Arena - jds.fr",
+      "description": "Michel Jonasz en concert à la Narbonne Arena &nbsp;&nbsp; jds.fr",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU0lHeE5ZVEtLM1Q1VEUxWWxuNjZESW02X3hMRk5vVWJuU1VxSm9aU3pQQTVMSGw1SXNSTnBkMjBBRXRoaGNYWUV2Tm1rT1dFd2U3dUdjeEJOM0kwajdHMUQtVnFGeHl4ZUNzTktiRGZRNE5COE92dlBTQzViQ2xvRkllVTRBVzZSbTNQcGNtbWU3Y29qc2NTUlp5aTkySkV6eTB0ZzRn?oc=5",
+      "date": "2026-12-12T05:10:15.000Z",
+      "publishedAt": "2026-12-12T05:10:15.000Z",
       "kind": "event",
       "category": "Événements locaux",
       "sourceId": "evenements-narbonne",
       "sourceName": "Veille sorties · événements adaptés au bar-bus",
-      "score": 29,
+      "score": 41,
       "relevanceReasons": [
-        "concert"
+        "concert",
+        "Narbonne"
       ],
       "city": "Narbonne",
       "latitude": 43.1843,
       "longitude": 3.0031
     },
     {
-      "id": "opportunites-aude-TEVTIE5BREFMRVRTIOKAkyBNQVJD",
-      "title": "LES NADALETS – MARCHÉ DE NOËL Gruissan – 13 décembre 2026 - Unidivers",
-      "description": "LES NADALETS – MARCHÉ DE NOËL Gruissan – 13 décembre 2026 &nbsp;&nbsp; Unidivers",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaXE3ZmQ1bUVDVjhhSHprckltbjBrU0Vyd2RiblpBT05faG0wUWltU2IzT1UtcWZBS2pfMG01VVJtNV84NEhjVkppTkMteTdaQ3FRVUFEa1dVOUpTaGlQU19HQXVZUDF6dGlZLWNXUnRUX1pJbHc1bjk0X0JyUjA0YWRDMnRqNEU?oc=5",
-      "date": "2026-12-11T19:09:46.000Z",
-      "publishedAt": "2026-12-11T19:09:46.000Z",
+      "id": "evenements-narbonne-IkPigJllc3QgbGEgcHJlbWnDqHJl",
+      "title": "\"C’est la première fois que nous organisons un festival de Noël canin\" : insolite mais bien vrai, les chiens aussi seront gâtés à Béziers en décembre - Midi Libre",
+      "description": "\"C’est la première fois que nous organisons un festival de Noël canin\" : insolite mais bien vrai, les chiens aussi seront gâtés à Béziers en décembre &nbsp;&nbsp; Midi Libre",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxORC1oZUZGTjBCMHlmbzZIa2JtbUVJeDdLWWZIWEs5Nkx3MGVrRkJ2M0R4UHZ4cVdHX3dabmZvS2p2dzVqRjIyWHEyS1llTEQ0TWJVamxCc0FmRW0xalhYdG9JZzNGMTR6eDc0LVFsTk5TdTRGOFRsc2k2ZlBTNXZhWU5FeTJBc1hhd1k5M0RnSkVwd2ZnNHREVVUtOVlaczJVM3U1dkxxeDE3aEtvMndYSk5KUTA1Q2s4Y0N2TVpqWDkwS0dVcTJOQ2ZYNXJjQk1YSy0zTWhPcmlaU3dqVHE4TW5IaVRUd05FdHU1N0RrRlp3NFJ1aC00RXZBLUdaTjBQTmcxZFhtaU94RWc5MjZxX0licG1DMWQ5NEI2Yw?oc=5",
+      "date": "2026-12-11T08:00:00.000Z",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
       "kind": "event",
-      "category": "Opportunités commerciales",
-      "sourceId": "opportunites-aude",
-      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
-      "score": 46,
+      "category": "Événements locaux",
+      "sourceId": "evenements-narbonne",
+      "sourceName": "Veille sorties · événements adaptés au bar-bus",
+      "score": 36,
       "relevanceReasons": [
-        "marché de Noël",
-        "marché",
-        "Gruissan"
+        "festival"
       ],
-      "city": "Gruissan",
-      "latitude": 43.1074,
-      "longitude": 3.0872
+      "city": "Béziers",
+      "latitude": 43.3442,
+      "longitude": 3.2158
     },
     {
       "id": "opportunites-aude-TWFyY2jDqSBkZSBOb8OrbCwgImJh",
       "title": "Marché de Noël, \"bain des givrés\", urban trail… une commune du littoral lance sa \"forêt enchantée\" dans l'Aude - Actu.fr",
       "description": "Marché de Noël, \"bain des givrés\", urban trail… une commune du littoral lance sa \"forêt enchantée\" dans l'Aude &nbsp;&nbsp; Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMjBxaUZwSlpadmJvMTVQQTBPTEIwaHJhRnk0bXpxTURDQW5YLXpDZnRVaWQ2ZV9WMVJtX3pSbXAwd0o3RXNycDM1UWduMEpiQkVtNjhhTGJ6WjAycGIzTXYwT0t6QktMY3VVOURJcVYwQmJqRTVwd1Jld1hvYjdybUNha0tjX0FDdGp5ZGZnVFBJUDlZQWU1TllwVUx6YkJTUWRYbFRzdW9JekszVnRxWDg1ZjRVc2tGZ3JsR2hfLWJlRENMUE1PeExTd1R0S0dPOWFOVTJnMXRVUGdTNXN4LW1rcnBFWU5mSU41dWZULTdQTXRPSW5zLUtR?oc=5",
-      "date": "2026-12-11T16:32:02.000Z",
-      "publishedAt": "2026-12-11T16:32:02.000Z",
+      "date": "2026-12-11T08:00:00.000Z",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
       "kind": "event",
       "category": "Opportunités commerciales",
       "sourceId": "opportunites-aude",
@@ -381,50 +421,12 @@
       "longitude": 3.0031
     },
     {
-      "id": "evenements-narbonne-Q29uY2VydCBkZSBOb8OrbCwgw6Ag",
-      "title": "Concert de Noël, à la lueur des bougies - jds.fr",
-      "description": "Concert de Noël, à la lueur des bougies &nbsp;&nbsp; jds.fr",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMjZKY05oWmV1Y2pieUtCcUhKT2JrOV9vM3NmZXJ6LVNndnpwcGdHS05XM3VTZFMtZEs3dnQtVjRxMWNWT1E1RHFVZ2dBZGd5b3BPazBkRWY0NFYzekhhWlpfTDNrT24zZVFSVmxkSkVrSTBsRWphcDVqMWxlMEt0Mm1lMHlLdzNyV0Fwazdfa0lUcE9mNG9OaUZORzRZVHNxQ2Fidw?oc=5",
-      "date": "2026-12-11T14:53:24.000Z",
-      "publishedAt": "2026-12-11T14:53:24.000Z",
-      "kind": "event",
-      "category": "Événements locaux",
-      "sourceId": "evenements-narbonne",
-      "sourceName": "Veille sorties · événements adaptés au bar-bus",
-      "score": 29,
-      "relevanceReasons": [
-        "concert"
-      ],
-      "city": "Narbonne",
-      "latitude": 43.1843,
-      "longitude": 3.0031
-    },
-    {
-      "id": "evenements-narbonne-IkPigJllc3QgbGEgcHJlbWnDqHJl",
-      "title": "\"C’est la première fois que nous organisons un festival de Noël canin\" : insolite mais bien vrai, les chiens aussi seront gâtés à Béziers en décembre - Midi Libre",
-      "description": "\"C’est la première fois que nous organisons un festival de Noël canin\" : insolite mais bien vrai, les chiens aussi seront gâtés à Béziers en décembre &nbsp;&nbsp; Midi Libre",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxORC1oZUZGTjBCMHlmbzZIa2JtbUVJeDdLWWZIWEs5Nkx3MGVrRkJ2M0R4UHZ4cVdHX3dabmZvS2p2dzVqRjIyWHEyS1llTEQ0TWJVamxCc0FmRW0xalhYdG9JZzNGMTR6eDc0LVFsTk5TdTRGOFRsc2k2ZlBTNXZhWU5FeTJBc1hhd1k5M0RnSkVwd2ZnNHREVVUtOVlaczJVM3U1dkxxeDE3aEtvMndYSk5KUTA1Q2s4Y0N2TVpqWDkwS0dVcTJOQ2ZYNXJjQk1YSy0zTWhPcmlaU3dqVHE4TW5IaVRUd05FdHU1N0RrRlp3NFJ1aC00RXZBLUdaTjBQTmcxZFhtaU94RWc5MjZxX0licG1DMWQ5NEI2Yw?oc=5",
-      "date": "2026-12-11T09:59:00.000Z",
-      "publishedAt": "2026-12-11T09:59:00.000Z",
-      "kind": "event",
-      "category": "Événements locaux",
-      "sourceId": "evenements-narbonne",
-      "sourceName": "Veille sorties · événements adaptés au bar-bus",
-      "score": 36,
-      "relevanceReasons": [
-        "festival"
-      ],
-      "city": "Béziers",
-      "latitude": 43.3442,
-      "longitude": 3.2158
-    },
-    {
       "id": "concurrence-locale-Tk9UUkUgU8OJUklFIDIvNiA6IGNl",
       "title": "NOTRE SÉRIE 2/6 : cette brasserie du Calvados mise sur le thème d’Harry Potter pour sa bière d’hiver au goût d’aspérule - Actu.fr",
       "description": "NOTRE SÉRIE 2/6 : cette brasserie du Calvados mise sur le thème d’Harry Potter pour sa bière d’hiver au goût d’aspérule &nbsp;&nbsp; Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWWMzNHV5UHVjUUhzOEY3T1ZEcjBzSkJiSzhzdDJvaHZ0V2JOWk5PYjNzbkVDLXhoNUVGZ0llVF9mVnQ3aVYxSm5CNHdhcVdYeTVaRUIzWXNVcXBSVUJ6Q0tvOUFLXzRReFJWWXo3OG9kMF9YYmx3bkxCWWlwbXlXbjBOVVFKVFRRbkZRaTdmUC1RVGJadWpNS3I1MnVlS0FfUDdxWkc3b1VvM2toMFVyVzlSUmYyYzFJMzBKbFloT2lOb1dSU1I3Q3RydDhXcEcyWlU0c3lxSTNhbmRyM1VLUHFBdHZsSHRoQUtMYVNFUldDd25NNTd1RUFwT0FYTGR0TU1pR3dn?oc=5",
-      "date": "2026-12-10T13:55:00.000Z",
-      "publishedAt": "2026-12-10T13:55:00.000Z",
+      "date": "2026-12-10T08:00:00.000Z",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
       "kind": "news",
       "category": "Concurrence",
       "sourceId": "concurrence-locale",
@@ -440,8 +442,8 @@
       "title": "La bière artisanale de la Brasserie Sainte Beuve s’invite sous le sapin avec un calendrier de l’Avent - Actu.fr",
       "description": "La bière artisanale de la Brasserie Sainte Beuve s’invite sous le sapin avec un calendrier de l’Avent &nbsp;&nbsp; Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOY1FUMllWM3I5ZmFncGpFV0NhWUV3NkQ5YmRVemF2aHhXVm1fS2IzblQwU2xabm56ZE1hZDJwQXg4S0d5bjhtR3IwVFRmWFFUaWRFYUQ2ZTNLZGN5ZF9QbmhBT2FIcENEUk91Nkp6SkpxbzlwLU5YaWxtTkFONzAxRTdUZnZJQ0ZFYjRGc2VjWlFrWm1ZMnV4bGdaeTdkOHV0bGVHOFZaLXViVzY3QTd2M1cwM0ludXJnOVh3TFBHUEFEZE5VWnhxTlViR1NDck92YWhEVElmR3BOWFM2WkpUel9oNDh4bGljVVNOV3kyenkyQ0xZMGNjb01aNA?oc=5",
-      "date": "2026-12-09T15:52:26.000Z",
-      "publishedAt": "2026-12-09T15:52:26.000Z",
+      "date": "2026-12-09T08:00:00.000Z",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
       "kind": "news",
       "category": "Marché de la bière",
       "sourceId": "actualites-biere",
@@ -453,33 +455,31 @@
       "city": "France / Occitanie"
     },
     {
-      "id": "opportunites-aude-TWFyY2jDqSBkZSBOb8OrbCBjZSBk",
-      "title": "Marché de Noël ce dimanche 13 décembre à Cuxac-d’Aude - L'Indépendant",
-      "description": "Marché de Noël ce dimanche 13 décembre à Cuxac-d’Aude &nbsp;&nbsp; L'Indépendant",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeXhRZGRyRWZLSS15QmVJZE16MmN4NExpdFF4bnpXSTFXWXlfODd6c1pTQVY3S0xjaWtkVnZ1MEpZa2JJbGNxZTVvdkpVUVlHWllYR3pUSjlWUzZVWUpndDlQSlBIVWM3UDgyYTVDQW1kNS1pSDJ2dDMtM21IQzlwcHEtZ3VVTWFTcXpLTDV6YzlHeHUzRnJ0RWVtN0lPNXFFVm8za0p1MA?oc=5",
-      "date": "2026-12-08T17:00:00.000Z",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "id": "evenements-narbonne-Q2hhbnRhbCBHb3lhIMOgIELDqXpp",
+      "title": "Chantal Goya à Béziers 2027 | Marie-Rose : billetterie du concert - jds.fr",
+      "description": "Chantal Goya à Béziers 2027 | Marie-Rose : billetterie du concert &nbsp;&nbsp; jds.fr",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlJ3RU5Bc2p2QnB4OG83MVh1cS11OUxvblRVdVFBdXZaSTZuMXg4WlJZalBTbS1ZQ2Y2Tml6QkRlUV92b0VieUpnVWh2dmo5NXFfYnFkS0E1cTg3a2xEOHV6NFNMRW5INnNQMzQ2Rk1TZzBMcHJFZC0yX295NUFYdGZXV3dwYS1walZrZlJGbDFXbUJFa3dseWRrZWhtWG00eEQ1Ymk4R2M?oc=5",
+      "date": "2026-12-08T23:47:17.000Z",
+      "publishedAt": "2026-12-08T23:47:17.000Z",
       "kind": "event",
-      "category": "Opportunités commerciales",
-      "sourceId": "opportunites-aude",
-      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
-      "score": 39,
+      "category": "Événements locaux",
+      "sourceId": "evenements-narbonne",
+      "sourceName": "Veille sorties · événements adaptés au bar-bus",
+      "score": 36,
       "relevanceReasons": [
-        "marché de Noël",
-        "marché",
-        "Aude"
+        "concert"
       ],
-      "city": "Narbonne",
-      "latitude": 43.1843,
-      "longitude": 3.0031
+      "city": "Béziers",
+      "latitude": 43.3442,
+      "longitude": 3.2158
     },
     {
       "id": "opportunites-aude-VW4gbWFyY2jDqSBkZSBOb8OrbCBh",
       "title": "Un marché de Noël au cœur de l’Antiquité ce samedi à Narbonne - https://www.mawebtv.fr/",
       "description": "Un marché de Noël au cœur de l’Antiquité ce samedi à Narbonne &nbsp;&nbsp; https://www.mawebtv.fr/",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbEVtS0tWTzFMSURpa1JjdERCbV9zbHA4WWJmcHR1WWF4OXdCNlJyZVRwVk92alhqWG5Bem5RR2U0VFVhR0N3bS1ITkg3d0pxQng5dU00V0Q1akV2em52QmtSMkpPVGZmMmlpdGJvRFc3bXJud1k5ZDNHWXNNdmtaTXJRLUs?oc=5",
-      "date": "2026-12-08T15:25:57.000Z",
-      "publishedAt": "2026-12-08T15:25:57.000Z",
+      "date": "2026-12-08T08:00:00.000Z",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
       "kind": "event",
       "category": "Opportunités commerciales",
       "sourceId": "opportunites-aude",
@@ -495,12 +495,52 @@
       "longitude": 3.0031
     },
     {
+      "id": "opportunites-aude-TWFyY2jDqSBkZSBOb8OrbCBjZSBk",
+      "title": "Marché de Noël ce dimanche 13 décembre à Cuxac-d’Aude - L'Indépendant",
+      "description": "Marché de Noël ce dimanche 13 décembre à Cuxac-d’Aude &nbsp;&nbsp; L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeXhRZGRyRWZLSS15QmVJZE16MmN4NExpdFF4bnpXSTFXWXlfODd6c1pTQVY3S0xjaWtkVnZ1MEpZa2JJbGNxZTVvdkpVUVlHWllYR3pUSjlWUzZVWUpndDlQSlBIVWM3UDgyYTVDQW1kNS1pSDJ2dDMtM21IQzlwcHEtZ3VVTWFTcXpLTDV6YzlHeHUzRnJ0RWVtN0lPNXFFVm8za0p1MA?oc=5",
+      "date": "2026-12-08T08:00:00.000Z",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "kind": "event",
+      "category": "Opportunités commerciales",
+      "sourceId": "opportunites-aude",
+      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
+      "score": 39,
+      "relevanceReasons": [
+        "marché de Noël",
+        "marché",
+        "Aude"
+      ],
+      "city": "Narbonne",
+      "latitude": 43.1843,
+      "longitude": 3.0031
+    },
+    {
+      "id": "evenements-narbonne-RkVTVElWQUwgU0FLVVJBIE1PTlRQ",
+      "title": "FESTIVAL SAKURA MONTPELLIER 2027 - beziers-actualites.fr",
+      "description": "FESTIVAL SAKURA MONTPELLIER 2027 &nbsp;&nbsp; beziers-actualites.fr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORk1lMGdWZW9xbnFuSVpWbHJWVlNyMEM2a0xwdFRCbU1oQk55NmhRYlRhWFVOb0JyeFVIUTJuMHQ3TW5Ndi1CV29yTTlrNnBoY04wSVZuT0N3NGlHN3NwSzJnTTVqSjd4akdaUFBLUUpqcFRMMG9ZeVp5RjBHb2xHclN3V1k?oc=5",
+      "date": "2026-12-06T09:15:04.000Z",
+      "publishedAt": "2026-12-06T09:15:04.000Z",
+      "kind": "event",
+      "category": "Événements locaux",
+      "sourceId": "evenements-narbonne",
+      "sourceName": "Veille sorties · événements adaptés au bar-bus",
+      "score": 36,
+      "relevanceReasons": [
+        "festival"
+      ],
+      "city": "Béziers",
+      "latitude": 43.3442,
+      "longitude": 3.2158
+    },
+    {
       "id": "opportunites-aude-Q2Ugd2Vlay1lbmQgw6AgTmFyYm9u",
       "title": "Ce week-end à Narbonne, 6 idées sorties incontournables pour décembre : marché de Noël, festival d'humour, salon chocolat et ateliers créatifs - jds.fr",
       "description": "Ce week-end à Narbonne, 6 idées sorties incontournables pour décembre : marché de Noël, festival d'humour, salon chocolat et ateliers créatifs &nbsp;&nbsp; jds.fr",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ0xwbDBxNHlrT0x3anJFN2pLWlRRREhWVTlGa2RDdGFfMm1EOWxPY3QzOWdQUmIycXpUc2U1UUZBRWxzcmI4dUw5SzhMSjRjX000aE5oVmhQbVhtcHB6a3pMRnM3MVVma3RlLTZaR1N1QlRrS3JfUGVlOVBucVBGQUdzME91cXIwOUN2eDVZQS1jRXY1ald4emhBb21ISmZtRUFjeTlFeVp1aHNScy1Fd2hxZkR1OHRvM015V080azQ?oc=5",
-      "date": "2026-12-05T19:01:29.000Z",
-      "publishedAt": "2026-12-05T19:01:29.000Z",
+      "date": "2026-12-06T08:00:00.000Z",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
       "kind": "event",
       "category": "Opportunités commerciales",
       "sourceId": "opportunites-aude",
@@ -511,6 +551,46 @@
         "festival",
         "marché",
         "Narbonne"
+      ],
+      "city": "Narbonne",
+      "latitude": 43.1843,
+      "longitude": 3.0031
+    },
+    {
+      "id": "opportunites-aude-TUFSQ0jDiSBERSBOT8OLTCA3w4hN",
+      "title": "MARCHÉ DE NOËL 7ÈME ÉDITION Couffoulens – 6 décembre 2026 - Unidivers",
+      "description": "MARCHÉ DE NOËL 7ÈME ÉDITION Couffoulens – 6 décembre 2026 &nbsp;&nbsp; Unidivers",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY01DQUFPU2Ezd1V0cXphVXlLMTdTZm9aWl92STJoQklrbHkzbE1NMnMxQmpFbU9ycU9JaFR4cEZjeXJYbzI0c3lDbi1UR3FMb24zc1liU1p6VXEzSlZvd1pSTVM5dVZ6bmQ0b2IwUldkeW5LeDFpWUczZG1mRFQzLUlOcnNfV3FIeDFF?oc=5",
+      "date": "2026-12-06T08:00:00.000Z",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "kind": "event",
+      "category": "Opportunités commerciales",
+      "sourceId": "opportunites-aude",
+      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
+      "score": 34,
+      "relevanceReasons": [
+        "marché de Noël",
+        "marché"
+      ],
+      "city": "Narbonne",
+      "latitude": 43.1843,
+      "longitude": 3.0031
+    },
+    {
+      "id": "opportunites-aude-TUFSQ0jDiSBERSBOT8OLTCBERSBM",
+      "title": "MARCHÉ DE NOËL DE L’ABBAYE DE CAPSERVY Villardonnel – 6 décembre 2026 - Unidivers",
+      "description": "MARCHÉ DE NOËL DE L’ABBAYE DE CAPSERVY Villardonnel – 6 décembre 2026 &nbsp;&nbsp; Unidivers",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZndsdzBzQ2s3YmtVMnJnZ1hLVDlNdG9ncXRVWE5CeWkwWC1fOTA0MjhQYnFrS0dfRWc4TFhpRWh6MnZFTVE3VGZjcVNGTzY3UEZtU0hZN2ozaHJSOHVOS244VUI1VGlURE10VjZtVV9JN3VFLWtPNnNPc0RtVmg4UWIySjBNaG5vOVU2czhraENZS0wzbzhoakFR?oc=5",
+      "date": "2026-12-06T08:00:00.000Z",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "kind": "event",
+      "category": "Opportunités commerciales",
+      "sourceId": "opportunites-aude",
+      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
+      "score": 34,
+      "relevanceReasons": [
+        "marché de Noël",
+        "marché"
       ],
       "city": "Narbonne",
       "latitude": 43.1843,
@@ -578,24 +658,43 @@
       "longitude": 2.3491
     },
     {
-      "id": "opportunites-aude-TUFSQ0jDiSBERSBOT8OLTCBERSBM",
-      "title": "MARCHÉ DE NOËL DE LA MAISON LAMOURELLE Carcassonne – 12 décembre 2026 - Unidivers",
-      "description": "MARCHÉ DE NOËL DE LA MAISON LAMOURELLE Carcassonne – 12 décembre 2026 &nbsp;&nbsp; Unidivers",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdDgwWUtleE85dXRyQnllZUZJOXNkejVzSEJiVmZEYWdnSGxQek43VUlaRlV6YmtGWW9YQlNIeUI4XzFuSDV6T1pYa1l1Sm9uYzAzM2VDQUxMX3RqckprZ1ZpQ0pQMzFUNGxuNzhSaVFwQWNVUVh5NVkwLTk3UU05dTBnUmY3QmVnR3YtX09zVjZwb0FXLXJCS0dR?oc=5",
-      "date": "2026-12-02T04:08:52.000Z",
-      "publishedAt": "2026-12-02T04:08:52.000Z",
+      "id": "evenements-narbonne-Q09NUExFVCAtIExvw69jIE5vdHRl",
+      "title": "COMPLET - Loïc Nottet en concert à Sérignan - Office de Tourisme de Béziers Méditerranée",
+      "description": "COMPLET - Loïc Nottet en concert à Sérignan &nbsp;&nbsp; Office de Tourisme de Béziers Méditerranée",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQnFJRWZBd1VDR1RtbnlMY0M3MkcyNFNxamY0M1FGU1F1aWpULThkWS1NNUt5MTE3UGlYa1lpWjJuYzhTZGRiUWlQR1dGQU5OLUI0OXNnWEhCbkhMSXFjNy1LcDhSNzNpZ3QxeU5iT1ktVnAtUVA5enlyYjYxOWpnYWl1alZOdWRVRzlmaXV6VG0?oc=5",
+      "date": "2026-12-04T21:29:55.000Z",
+      "publishedAt": "2026-12-04T21:29:55.000Z",
       "kind": "event",
-      "category": "Opportunités commerciales",
-      "sourceId": "opportunites-aude",
-      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
+      "category": "Événements locaux",
+      "sourceId": "evenements-narbonne",
+      "sourceName": "Veille sorties · événements adaptés au bar-bus",
+      "score": 36,
+      "relevanceReasons": [
+        "concert"
+      ],
+      "city": "Béziers",
+      "latitude": 43.3442,
+      "longitude": 3.2158
+    },
+    {
+      "id": "evenements-narbonne-UmVuY29udHJlcyBBdXRvdXIgRGUg",
+      "title": "Rencontres Autour De La Bande Dessinée 2027 - Festival Gruissan : dates, programmation, billetterie - jds.fr",
+      "description": "Rencontres Autour De La Bande Dessinée 2027 - Festival Gruissan : dates, programmation, billetterie &nbsp;&nbsp; jds.fr",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQam84ZWpJRHFzOXFnd2hIRXVKMWI5eVBmWDNvSFNzeEM4SS1wT2kwSk05OThLRTdIX3V0YnE3d2tEdWduUkxwYUVTSDB2YzdXUzgwczF2b09sTUhoU1JpM2s1bFVqWlVrWTdKYzMtOFlrV2tXQ0VEWnNEaXdFMmhHaVRtTDJWOFVfVnkyMmd5MkhSdXo0cVVVUzM3UGxIODBoQVE?oc=5",
+      "date": "2026-12-04T06:33:13.000Z",
+      "publishedAt": "2026-12-04T06:33:13.000Z",
+      "kind": "event",
+      "category": "Événements locaux",
+      "sourceId": "evenements-narbonne",
+      "sourceName": "Veille sorties · événements adaptés au bar-bus",
       "score": 41,
       "relevanceReasons": [
-        "marché de Noël",
-        "marché"
+        "festival",
+        "Gruissan"
       ],
-      "city": "Carcassonne",
-      "latitude": 43.213,
-      "longitude": 2.3491
+      "city": "Gruissan",
+      "latitude": 43.1074,
+      "longitude": 3.0872
     },
     {
       "id": "evenements-narbonne-SXpvIEZpdHpSb3kgw6AgQsOpemll",
@@ -654,25 +753,24 @@
       "longitude": 3.0031
     },
     {
-      "id": "opportunites-aude-Qm91cnNlIGF1eCBqb3VldHMgZXQg",
-      "title": "Bourse aux jouets et marché de Noël : une édition réussie pour les Amis de la maternelle à Sallèles-d'Aude - L'Indépendant",
-      "description": "Bourse aux jouets et marché de Noël : une édition réussie pour les Amis de la maternelle à Sallèles-d'Aude &nbsp;&nbsp; L'Indépendant",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMkE3QVZfbHo1N2did0lrOTRJQ2ZRYjFpUk04bEF4RUY4ZmVKSVVUTjVrUlJ1c2k1dDRaYlV4RGZ5MTJodmpydkZiZWs1d1JXQUNlZWR6dlNQaWZsU0k0Zm5vVE03Y2lDbl9IVjVOZ2xEUUIwYmJMQmVrdzJjRTJQSjEwVVYwRkxudFJpTHljdlkxUGEzeV9ueV9nUGlfb3ZUc2Vac0VVc2NNMEFnaUo1VE9EdWtVUHBkaGQ1WFpWMU9WM3lNa21mS2ZETXVQUU1tcGlHT2hITVBfVUprMkpYdjJLeU94V3dqRkxj?oc=5",
-      "date": "2026-11-29T16:09:00.000Z",
-      "publishedAt": "2026-11-29T16:09:00.000Z",
+      "id": "evenements-narbonne-TWF0YWNhbXAgRmVzdGl2YWwgMjAy",
+      "title": "Matacamp Festival 2027 - Gruissan : dates, programmation, billetterie - jds.fr",
+      "description": "Matacamp Festival 2027 - Gruissan : dates, programmation, billetterie &nbsp;&nbsp; jds.fr",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMnI0ZlFPYnhOQlVQTDJ3T3JKVWhoQkNZNV9YZWI0TDdkZFRLZVFNRnNpS2M0WVEwNmFtZkc1c3MwSTZQcWVsWWhHZjE2MVpEX1l3V3VJUWxlTXEtZm1SeEdlUzlZMUFWOHFfWkc4dWo0XzliSENMRGNSbTJnVjYxRGh5SUtnUQ?oc=5",
+      "date": "2026-12-01T06:36:03.000Z",
+      "publishedAt": "2026-12-01T06:36:03.000Z",
       "kind": "event",
-      "category": "Opportunités commerciales",
-      "sourceId": "opportunites-aude",
-      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
-      "score": 39,
+      "category": "Événements locaux",
+      "sourceId": "evenements-narbonne",
+      "sourceName": "Veille sorties · événements adaptés au bar-bus",
+      "score": 41,
       "relevanceReasons": [
-        "marché de Noël",
-        "marché",
-        "Aude"
+        "festival",
+        "Gruissan"
       ],
-      "city": "Narbonne",
-      "latitude": 43.1843,
-      "longitude": 3.0031
+      "city": "Gruissan",
+      "latitude": 43.1074,
+      "longitude": 3.0872
     },
     {
       "id": "evenements-narbonne-Q09OQ0VSVCBERSBOT8OLTCBERSBG",
@@ -696,8 +794,8 @@
     },
     {
       "id": "evenements-narbonne-Q2Ugd2Vlay1lbmQgw6AgTmFyYm9u",
-      "title": "Ce week-end à Narbonne, 5 sorties à ne pas rater : illuminations de Noël, David Hallyday en concert et bien plus encore du 27 au 29 novembre - JDS.fr",
-      "description": "Ce week-end à Narbonne, 5 sorties à ne pas rater : illuminations de Noël, David Hallyday en concert et bien plus encore du 27 au 29 novembre &nbsp;&nbsp; JDS.fr",
+      "title": "Ce week-end à Narbonne, 5 sorties à ne pas rater : illuminations de Noël, David Hallyday en concert et bien plus encore du 27 au 29 novembre - jds.fr",
+      "description": "Ce week-end à Narbonne, 5 sorties à ne pas rater : illuminations de Noël, David Hallyday en concert et bien plus encore du 27 au 29 novembre &nbsp;&nbsp; jds.fr",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcEh3MWdIOGhtT1FLZHJNbEpsWkkwb3dsZnQ5Q3RDazI2Y3dvekRDSnNZdWZZRXllNnJXS1V5VktHVEtvcjZ3N2k0QjAyWEtlcUZ6bmZrRFh0MmJnWUdGb3pXeVo0aWwtelZZRUdKZlRnTEJIN0tocFpRZ3VxNDZxemttOWl3ZUZqOXFtRm1MMkZfZ3Brd1lzZDhqdjRmQVVqaHhIZmQ1ZHBHel9iZnpldHQzSXRkY0dZYWc?oc=5",
       "date": "2026-11-29T08:00:00.000Z",
       "publishedAt": "2026-11-29T08:00:00.000Z",
@@ -732,6 +830,27 @@
       "city": "Béziers",
       "latitude": 43.3442,
       "longitude": 3.2158
+    },
+    {
+      "id": "opportunites-aude-Qm91cnNlIGF1eCBqb3VldHMgZXQg",
+      "title": "Bourse aux jouets et marché de Noël : une édition réussie pour les Amis de la maternelle à Sallèles-d'Aude - L'Indépendant",
+      "description": "Bourse aux jouets et marché de Noël : une édition réussie pour les Amis de la maternelle à Sallèles-d'Aude &nbsp;&nbsp; L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMkE3QVZfbHo1N2did0lrOTRJQ2ZRYjFpUk04bEF4RUY4ZmVKSVVUTjVrUlJ1c2k1dDRaYlV4RGZ5MTJodmpydkZiZWs1d1JXQUNlZWR6dlNQaWZsU0k0Zm5vVE03Y2lDbl9IVjVOZ2xEUUIwYmJMQmVrdzJjRTJQSjEwVVYwRkxudFJpTHljdlkxUGEzeV9ueV9nUGlfb3ZUc2Vac0VVc2NNMEFnaUo1VE9EdWtVUHBkaGQ1WFpWMU9WM3lNa21mS2ZETXVQUU1tcGlHT2hITVBfVUprMkpYdjJLeU94V3dqRkxj?oc=5",
+      "date": "2026-11-29T08:00:00.000Z",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "kind": "event",
+      "category": "Opportunités commerciales",
+      "sourceId": "opportunites-aude",
+      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
+      "score": 39,
+      "relevanceReasons": [
+        "marché de Noël",
+        "marché",
+        "Aude"
+      ],
+      "city": "Narbonne",
+      "latitude": 43.1843,
+      "longitude": 3.0031
     },
     {
       "id": "opportunites-aude-TUFSQ0jDiSBERSBOT8OLTCBDaGVt",
@@ -772,6 +891,23 @@
       "city": "Narbonne",
       "latitude": 43.1843,
       "longitude": 3.0031
+    },
+    {
+      "id": "actualites-biere-TGUgY29udHJhdCBkZSBicmFzc2Vy",
+      "title": "Le contrat de brasserie, de tireuse à bière professionnelle et de colonne de tirage pression : exclusivité d'approvisionnement, quota d'hectolitres, mise à disposition, maintenance et résiliation - Reda KOHEN",
+      "description": "Le contrat de brasserie, de tireuse à bière professionnelle et de colonne de tirage pression : exclusivité d'approvisionnement, quota d'hectolitres, mise à disposition, maintenance et résiliation &nbsp;&nbsp; Reda KOHEN",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNaFA4VnhOUWRELWo0cGtjc3dHUGNZSXJhVW1iWlNCY1FKM2E4MWtURjVMd2E1ZjBhQ2lkWldUNjVkVXdGY0hfU3FXbUQ0eXJDNXNodGhlS3VYZ3VrNV9rem1qOTR1SExOXzduY2dZbmpMY005LTFaZG9BUnk0YWtHUVZaQ1ZNc0ZWOV9pdFhmcmxZa2F4aGx4THk4NVM4VGV2dHFoTzhSRG10aDVwX0JFSVlVZVhVenB5cGJlZmVDOUxCOV8tX3c3eTlqVE1EYlhITEI1bDNoZWViN3RCS2QtWGRpQXl4REpIVUJDVmd6UDBUYVN0Q014dWxLdkU2YmxzQ1RNcTdVZnRTc1FXM1RER3R2d3dsaHFHRGg4alFMSlNsakR0bEVQcGJIOHFibHdmUEdnbG9Uc2dwWXhSMXNmTTlIMjU?oc=5",
+      "date": "2026-11-27T08:00:00.000Z",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "kind": "news",
+      "category": "Marché de la bière",
+      "sourceId": "actualites-biere",
+      "sourceName": "Veille métier · bière pression, blonde et artisanale",
+      "score": 29,
+      "relevanceReasons": [
+        "tireuse à bière"
+      ],
+      "city": "France / Occitanie"
     },
     {
       "id": "evenements-narbonne-VGhlIFN0cmFuZ2xlcnMgZW4gY29u",
@@ -880,8 +1016,8 @@
       "title": "Programme des Fééries de Noël à Narbonne 2026 : marché, patinoire, spectacles et animations - jds.fr",
       "description": "Programme des Fééries de Noël à Narbonne 2026 : marché, patinoire, spectacles et animations &nbsp;&nbsp; jds.fr",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLUZyOE8wcUc5cTIwbFZlNmdxb0FWZ1otMGRFYnRfVmFNaVVlY3J3QnY2VkZKQUEzblpDSXdTTTEzQVhrS3RwSEQxZjdJUUF2NjZxbmhiMTlTYkRCZGVjbkUyRzJfU1B0ckVSQl9wS1FGSFhVRlltSEVINlBVOEhwYk1Ydms0Mk5nczRtOWM0SVV1SWNicnItRDd4blE0anEyOVR0ZVpJcEJFYTFtazJWMGFCUHpvU0F6cTFvVEtxcGNFWHhlelgyYm1n?oc=5",
-      "date": "2026-11-25T12:08:38.000Z",
-      "publishedAt": "2026-11-25T12:08:38.000Z",
+      "date": "2026-11-25T08:00:00.000Z",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
       "kind": "event",
       "category": "Opportunités commerciales",
       "sourceId": "opportunites-aude",
@@ -914,6 +1050,44 @@
       "city": "Narbonne",
       "latitude": 43.1843,
       "longitude": 3.0031
+    },
+    {
+      "id": "evenements-narbonne-IkxlcyBjaGFuc29ucyBzb250IGNv",
+      "title": "\"Les chansons sont comme les parfums\" : Laurent Voulzy se confie quelques jours avant de jouer ses plus grands tubes en concert à Béziers - Midi Libre",
+      "description": "\"Les chansons sont comme les parfums\" : Laurent Voulzy se confie quelques jours avant de jouer ses plus grands tubes en concert à Béziers &nbsp;&nbsp; Midi Libre",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSEdpY204Uld5SHFOUUZ1a1JuSHlnbVp4VVNrZjlMY2NFWmlSYi1BYnZOQ0k2V3N1SWpmVG1MdlZCZFBCdWl1bWxOa1VrRzNoa25PdWo2bFVYNmUxOUEyUGZjUkEtREloTUliV0E1OWxQTlhaNW5TaVRPcUo5eXkyR2NCeTFGZm5NUmNGQVRnMnN3UjZBTUI1dHJEZFQ0TUdBNjgta3U4cWkyNmY2ZGZRMGtoWG5BUVVkOGo3Y2hieU5BUjloZ1VJTTZKRjhSN2ExcXRLcTI4N3dRVjNVTnFjSXc5bzJGd0RvTUdXeTlzR2lSYm5iVlBOcWtnd0RpVEdPNG9CeW1YRW5rN3FZczM4?oc=5",
+      "date": "2026-11-24T08:00:00.000Z",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "kind": "event",
+      "category": "Événements locaux",
+      "sourceId": "evenements-narbonne",
+      "sourceName": "Veille sorties · événements adaptés au bar-bus",
+      "score": 36,
+      "relevanceReasons": [
+        "concert"
+      ],
+      "city": "Béziers",
+      "latitude": 43.3442,
+      "longitude": 3.2158
+    },
+    {
+      "id": "prefecture-aude-U8OpY3VyaXTDqSByb3V0acOocmUg",
+      "title": "Sécurité routière - Préfecture de l'Aude",
+      "description": "Sécurité routière &nbsp;&nbsp; Préfecture de l'Aude",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUZBZV9nUkJlejFlZkdGQmktVTlQTF8xbzhXZ1RwTzRJSmFzU093c21pY0JlX1pQUFF5ZlM5QVJzOGZGc1NWZDlaaTVLTGs5ay16SU9sQ29YQTM1Z0lDa01yNnh0cm5oN1ZoM0xtUzZkbzQ1dHl6ZHFhLTM4eWh2QUlud0ZINkxCNHlDbENJeXJBd2FyN0p0R0l4YXFVVFpLd2luMVl3?oc=5",
+      "date": "2026-11-24T06:00:49.000Z",
+      "publishedAt": "2026-11-24T06:00:49.000Z",
+      "kind": "news",
+      "category": "Réglementation · événements dans l’Aude",
+      "sourceId": "prefecture-aude",
+      "sourceName": "Préfecture de l’Aude · règles locales pour événements",
+      "score": 27,
+      "relevanceReasons": [
+        "Aude",
+        "préfecture",
+        "sécurité"
+      ],
+      "city": "Aude"
     },
     {
       "id": "actualites-biere-VGFpbGxlIGR1IG1hcmNow6kgZGUg",
@@ -955,8 +1129,8 @@
     },
     {
       "id": "evenements-narbonne-TWFyY2jDqSBkZSBOb8OrbCwgY29u",
-      "title": "Marché de Noël, concert de Keren Ann, adieux de Roland Magdane : 6 sorties à ne pas rater à Béziers ce week-end du 20 au 22 novembre - JDS.fr",
-      "description": "Marché de Noël, concert de Keren Ann, adieux de Roland Magdane : 6 sorties à ne pas rater à Béziers ce week-end du 20 au 22 novembre &nbsp;&nbsp; JDS.fr",
+      "title": "Marché de Noël, concert de Keren Ann, adieux de Roland Magdane : 6 sorties à ne pas rater à Béziers ce week-end du 20 au 22 novembre - jds.fr",
+      "description": "Marché de Noël, concert de Keren Ann, adieux de Roland Magdane : 6 sorties à ne pas rater à Béziers ce week-end du 20 au 22 novembre &nbsp;&nbsp; jds.fr",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdVpjT0lOY0hmSFhfMXBUSVRTWGtPMmNZZUdHMlA5bjZFbWxJS1g3YzFSSkk5OTBROG1POFhxSS1oMjdUdl8xMUhwMnhXUlRyVjk3UW9pbnJ4NjNCRjk3S1FKR1diZUFWTHUzVml3R0F0YWRwdnlFdVh5MGlXcE5WRHNlaDM4SjlGRFkyMWRCcm9Zekw0Q0Z1SHU2bW9mVDVJeGQtdjhYWkx4QURVUWZreHQ4djBaTktuSlhUOA?oc=5",
       "date": "2026-11-22T08:00:00.000Z",
       "publishedAt": "2026-11-22T08:00:00.000Z",
@@ -1013,59 +1187,21 @@
       "longitude": 3.2158
     },
     {
-      "id": "prefecture-aude-TGVzIHByb2R1aXRzIHBzeWNob2Fj",
-      "title": "Les produits psychoactifs (alcool, stupéfiants, médicaments) et la conduite - Les services de l’État dans l'Aude",
-      "description": "Les produits psychoactifs (alcool, stupéfiants, médicaments) et la conduite &nbsp;&nbsp; Les services de l’État dans l'Aude",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQN3RBLVBrclBJZ0dpTDlSdWJLUEw4VFRCaHpmYUdEeDVyTFNHUURzdVEyTmxGbkpiZkVDY0Z3N2dBYXo0R2NqLVNLeE9PWTJYUjFMY0hrTjltMTVTa0ZxQ1oxVXhYckhDUWNSQVhGTmlMbk5veUEtMUpwTko3U2NCRzZpUjBGSHZwcFF2b2VLY3JLNkx4VHlLaFFEcU5aNEQ1VXBMNGpnd1JtM0ZRVm5ocjNxNllZZnRMbmFscnotcWRFS3lvYUJERnY3ODVPN21JRTU4dGFhQ1ZiNE5ibXA0VUJHTjRrTEk4S3hvTzRpOXduekdkLXpJdWozb0swamVQUjNvbnFn?oc=5",
-      "date": "2026-11-19T00:39:14.000Z",
-      "publishedAt": "2026-11-19T00:39:14.000Z",
-      "kind": "news",
-      "category": "Réglementation · événements dans l’Aude",
-      "sourceId": "prefecture-aude",
-      "sourceName": "Préfecture de l’Aude · règles locales pour événements",
-      "score": 34,
+      "id": "opportunites-aude-TWFyY2jDqSBEZSBOb8OrbCBBdSBD",
+      "title": "Marché De Noël Au Château Pech Céleyran Salles-d'Aude 2026 - dates, horaires, ouverture, programme - jds.fr",
+      "description": "Marché De Noël Au Château Pech Céleyran Salles-d'Aude 2026 - dates, horaires, ouverture, programme &nbsp;&nbsp; jds.fr",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHF0X0pQeEhyQVBjMlVaWjhmOHVkeTNVT2JhOHA2Y05NS1VUMkNaM0Ewa3ZTOFoxVkhxTDRPSnZOR1lodkptOGl6T254T2NnSHg1ZjN4bHhtenFvaF9wNVk4SUNjbk9VemVqWU5YdXg5YW1kOUp0OWJVc3AxOV94dlRwNmZNX0U2aF9HMDZGYmhxMXFjT1ZzemlUWXg4TUV4aDJEMGV2ajB6NGs?oc=5",
+      "date": "2026-11-21T08:00:00.000Z",
+      "publishedAt": "2026-11-21T08:00:00.000Z",
+      "kind": "event",
+      "category": "Opportunités commerciales",
+      "sourceId": "opportunites-aude",
+      "sourceName": "Veille commerciale · buvettes et vendeurs de bière",
+      "score": 39,
       "relevanceReasons": [
-        "alcool",
+        "marché de Noël",
+        "marché",
         "Aude"
-      ],
-      "city": "Aude"
-    },
-    {
-      "id": "evenements-narbonne-RW50cmUgamF6eiBldCBiYXJvcXVl",
-      "title": "Entre jazz et baroque : le somptueux concert de Musique en Monument à Narbonne - L'Indépendant",
-      "description": "Entre jazz et baroque : le somptueux concert de Musique en Monument à Narbonne &nbsp;&nbsp; L'Indépendant",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVDR3UmZyeE8wdUlvRmxXbE9pdldXOWt2c2hzOXpiRTNzWlpxM3pkbUlFRnFEdXEwYVJpbEdrdl8yMWlSOEl4bFJkcjZheExZa0pTN1ZHWlltMGtzcTE0eUVuRjhCM2xaX2NCTl9sRDdjOERpaFJkNEpYUWM4MFVJMFJMSlh6Z2pFaUp2VXlkT2hQMGRXXzQyMUpfcWN6dk9YRjBoR3Zva2VuMWdRRVpRejhrNWNHYjBYRVJlcWxnckNHX2FFdklN?oc=5",
-      "date": "2026-11-18T08:00:00.000Z",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "kind": "event",
-      "category": "Événements locaux",
-      "sourceId": "evenements-narbonne",
-      "sourceName": "Veille sorties · événements adaptés au bar-bus",
-      "score": 46,
-      "relevanceReasons": [
-        "concert",
-        "bar",
-        "Narbonne"
-      ],
-      "city": "Narbonne",
-      "latitude": 43.1843,
-      "longitude": 3.0031
-    },
-    {
-      "id": "evenements-narbonne-TmFyYm9ubmUgOiBxdWF0cmUgc29s",
-      "title": "Narbonne : quatre solistes d’exception réunis à l’Abbaye de Fontfroide pour un concert dans l’univers musical de Gustave Fayet - L'Indépendant",
-      "description": "Narbonne : quatre solistes d’exception réunis à l’Abbaye de Fontfroide pour un concert dans l’univers musical de Gustave Fayet &nbsp;&nbsp; L'Indépendant",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRWhHOGN6MzgzSXN0QVRmbmpJeno5Zk04MnNQUk9GLVlTOWVWMHVYYmdMS01WcnNJMFdjQUg1bnRhUXgxeHI5Qml0UUw0U2JrMk1PUUhwUFNfbmpncVRnWHNFNU1oVkd1ZlByNlJERXlzNlFtLWZhRWhvY1FLUW1nWDBudmpqSUhFdWI2SFZQQ1A3bnNTSmNVUTlsU19GTTdXM29ZVnpVdVV3djh0SGlScmVNWEp6V3lHaTRwLVQ2MVpHMWRQME80T2ZfWEo4d2ZacHctZUhCaVFCMGVleDNmVXVOVXZ3M0ZWdHRuNG5GM2ZsQ3JnZWt0bGRURi1OU3M3N2o4?oc=5",
-      "date": "2026-11-18T08:00:00.000Z",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "kind": "event",
-      "category": "Événements locaux",
-      "sourceId": "evenements-narbonne",
-      "sourceName": "Veille sorties · événements adaptés au bar-bus",
-      "score": 41,
-      "relevanceReasons": [
-        "concert",
-        "Narbonne"
       ],
       "city": "Narbonne",
       "latitude": 43.1843,
@@ -1073,56 +1209,56 @@
     }
   ],
   "weather": {
-    "updatedAt": "2026-12-16T15:55:37.685Z",
+    "updatedAt": "2026-12-21T07:39:40.032Z",
     "days": [
       {
-        "date": "2026-12-16",
-        "code": 3,
-        "max": 15.1,
-        "min": 4.8,
-        "precipitation": 10
-      },
-      {
-        "date": "2026-12-17",
-        "code": 63,
-        "max": 15.2,
-        "min": 5.9,
-        "precipitation": 83
-      },
-      {
-        "date": "2026-12-18",
-        "code": 53,
-        "max": 10.6,
-        "min": 6.3,
-        "precipitation": 53
-      },
-      {
-        "date": "2026-12-19",
-        "code": 51,
-        "max": 12.3,
-        "min": 5.9,
-        "precipitation": 37
-      },
-      {
-        "date": "2026-12-20",
-        "code": 51,
-        "max": 13.5,
-        "min": 6.4,
-        "precipitation": 54
-      },
-      {
         "date": "2026-12-21",
-        "code": 80,
-        "max": 10.5,
-        "min": 8.2,
-        "precipitation": 18
+        "code": 53,
+        "max": 11.5,
+        "min": 8.5,
+        "precipitation": 95
       },
       {
         "date": "2026-12-22",
-        "code": 80,
-        "max": 10,
-        "min": 6.7,
-        "precipitation": 26
+        "code": 61,
+        "max": 11.2,
+        "min": 7,
+        "precipitation": 98
+      },
+      {
+        "date": "2026-12-23",
+        "code": 3,
+        "max": 9.6,
+        "min": 5.8,
+        "precipitation": 0
+      },
+      {
+        "date": "2026-12-24",
+        "code": 3,
+        "max": 14,
+        "min": 7.2,
+        "precipitation": 0
+      },
+      {
+        "date": "2026-12-25",
+        "code": 45,
+        "max": 15.9,
+        "min": 6.6,
+        "precipitation": 0
+      },
+      {
+        "date": "2026-12-26",
+        "code": 3,
+        "max": 15.1,
+        "min": 9.1,
+        "precipitation": 0
+      },
+      {
+        "date": "2026-12-27",
+        "code": 3,
+        "max": 11.7,
+        "min": 5.4,
+        "precipitation": 8
       }
     ]
   }
